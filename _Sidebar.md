@@ -4,7 +4,7 @@
 
 Shard
 
-* [Downloads](https://github.com/UO-Eclipse/Ultima-Eclipse/Downloads)
+* [Download Game Launcher](https://github.com/UO-Eclipse/Ultima-Eclipse/releases/download/medium-size/ultima-eclipse-mini-launcher.rar)
 * [How To Play](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/How-To-Play)
 * [Referral Rewards](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Referral-Rewards)
 
