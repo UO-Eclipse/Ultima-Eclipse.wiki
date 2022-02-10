@@ -1,24 +1,29 @@
 Rune Crafting allows you to create extremely powerful gear on Ultima Eclipse.  While you may see some players walking around with crazy gear, bare in mind - it came at quite a gamble.
 
-**Rough Stones**
+## Rough Stones
 
 Rough Stones are used to create blank runes (not to be confused with runes that go in runebooks, they're completely different).  You can craft these using the Rune Crafting menu, accessed by using a Rune Chisel.
 
-**Rune Chisel**
+## Rune Chisel
 
 Rune Chisels can be purchased from any NPC scribe.  They have uses, just like any other tool and will break when the uses run out.
 
-**Rune Crafting**
+**Required Skills**
 
-Once you have crafted a rough stone into a blank rune, choose the enhancement you wish to craft.  Each rune has a syllable associated to it's affect on gear.
+* Inscription: Main Skill To Determine Chance Of Crafting
+* Magery: 120 Required
 
-**Applying Your Rune To Gear**
+## Rune Crafting
+
+Once you have crafted a rough stone into a blank rune, choose the enhancement you wish to craft.  Each rune has a syllable associated to it's affect on gear.  You can find the list at the bottom of this page.
+
+## Applying Your Rune To Gear
 
 Double click the crafted rune and target the gear you wish to add the attribute to.  
 
 **Be careful!**  If the rune fails to apply to the gear, it is destroyed **forever**!
 
-**Syllable - Effect**
+## Syllable - Effect List
 
 * aglo - durability bonus
 * ahm -	spell channeling
