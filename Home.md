@@ -1,1 +1,1 @@
-## Welcome to the Ultima-Eclipse Wiki!
+## Welcome to the Ultima Eclipse Wiki!
