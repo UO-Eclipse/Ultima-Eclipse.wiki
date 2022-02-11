@@ -21,7 +21,7 @@ Once you have crafted a rough stone into a blank rune, choose the enhancement yo
 
 Double click the crafted rune and target the gear you wish to add the attribute to.  
 
-**Be careful!**  If the rune fails to apply to the gear, it is destroyed **forever**!
+**Be careful!**  If the rune fails to apply to the gear, **your gear** and the rune are destroyed **forever**!
 
 ## Syllable - Effect List
 
