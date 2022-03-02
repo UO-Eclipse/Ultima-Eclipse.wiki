@@ -18,6 +18,7 @@ Custom Systems
 * [Daily Tasks](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Daily-Tasks)
 * [Dungeon Overlords and Demigods](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Dungeon-Overlords)
 * [Enhancement Crystals](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Enhancement-Crystals)
+* [For Sale System](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/For-Sale-System)
 * [Glimmering Chest of Belongings](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Glimmering-Chests)
 * [Gold Raffle](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Gold-Raffle)
 * [Gold Shop (The Fence)](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Gold-Shop)
