@@ -14,6 +14,7 @@ Custom Systems
 * [Achievements](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Achievements)
 * [Auction House](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Auction-House)
 * [Custom Tamables](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Custom-Tamables)
+* [Daily Tasks](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Daily-Tasks)
 * [Dungeon Overlords and Demigods](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Dungeon-Overlords)
 * [Enhancement Crystals](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Enhancement-Crystals)
 * [Gameplay Rewards](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Gameplay-Rewards)
@@ -26,12 +27,14 @@ Custom Systems
 * [Perks](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Perks)
 * [Player Cities and Landscaping](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Player-Cities)
 * [PvM Ranking](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/PvM-Ranking)
+* [Quest Master](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Quest-Master)
 * [Relics](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Relics)
 * [Resource Orders](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Resource-Orders)
 * [Rune Crafting](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Rune-Crafting)
 * [Texas Holdem Poker](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Texas-Holdem)
 * [Town Houses](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Town-Houses)
 * [Town Invasions](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Town-Invasions)
+* [Unearthed Artifacts](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Unearthed-Artifacts.md)
 
 Customized Core Systems
 
