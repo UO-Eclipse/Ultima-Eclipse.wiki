@@ -1,9 +1,8 @@
 # Summary
 
-**Referral Rewards** are items purchasable by using *Referral Points*.  These points are gained by having your friends join the shard and targeting you as the person who referred them.
+**Referral Rewards** are items purchasable by using *Referral Points*.  These points are gained by having your friends join the shard and targeting you as the person who referred them.  You both get a point!
 
-Simply have the player you invited to Eclipse use the [referral command and target your character.  You both get a point!
-
+If the menu is closed by accident, you may re-open it with the [referral command. 
 
 ## Donation Bonus
 
