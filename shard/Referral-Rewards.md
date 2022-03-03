@@ -2,9 +2,10 @@
 
 ---
 
-**Referral Rewards** are items purchasable by using *Referral Points*.  These points are gained by having your friends join the shard and targeting you as the person who referred them.  The purchase stones to use your points can be found in common areas such as Luna Bank and Britain Bank.
+**Referral Rewards** are items purchasable by using *Referral Points*.  These points are gained by having your friends join the shard and targeting you as the person who referred them.
 
-![Image Alt Tag](https://uoeclipse.com/img/wiki/referral_rewards_1.png)
+Simply have the player you invited to Eclipse use the [referral command and target your character.  You both get a point!
+
 
 ## Donation Bonus
 
