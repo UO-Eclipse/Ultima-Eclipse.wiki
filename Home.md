@@ -9,3 +9,16 @@ Eclipse is a free to play, non-pvp, private Ultima Online game server that is lo
 We feature over 100 million custom artifacts, thousands of custom mobs, champs, peerless and tamables - and that's barely scratching the surface.
 
 Build your own city with our City Landscaping System, tackle some of the hundreds of achievements available, defeat dungeon bosses, participate in daily events and auctions - or choose your own path!
+
+Your First Character Starts With:
+
+* All Skills GM
+* 100 Each Stat
+* 500k Gold
+* Personal Bless Deed
+* Account Runebook (Travel Tool)
+* Full Spellbooks
+* Starter LRC Suit
+* Better Loot +2 Days
+* Drop No Items On Death +2 Days
+* Automatic Resurrection +2 Days
