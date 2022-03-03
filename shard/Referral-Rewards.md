@@ -8,9 +8,11 @@
 
 ## Donation Bonus
 
+---
+
 Any player that donates that has marked you as their referrer, will automatically give you a bonus 20% of the Eclipse Scrolls they purchase.  For the lifetime of the account!
 
-# Rewards
+## Referral Rewards Shop
 
 ---
 
