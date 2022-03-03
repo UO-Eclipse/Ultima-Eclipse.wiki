@@ -13,3 +13,7 @@ On the main page of the gump, you can access each runebook by clicking on the ar
 ***Step 2:*** Below you can find the various buttons you'll find and what they do within the runebook:
 
 ![Ultima Eclipse - Account Runebook Available Functions](https://uoeclipse.com/img/wiki/acct_runebook2.png)
+
+## Resetting To Default Locations
+
+You can reset your entire account runebook to it's defaut locations by using the [runebookreset command.
