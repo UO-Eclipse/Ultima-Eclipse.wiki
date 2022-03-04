@@ -22,7 +22,6 @@ Custom Systems
 * [For Sale System](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/For-Sale-System)
 * [Glimmering Chest of Belongings](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Glimmering-Chests)
 * [Gold Raffle](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Gold-Raffle)
-* [Gold Shop (The Fence)](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Gold-Shop)
 * [Grab System](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Grab-System)
 * [Hue Center](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Hue-Center)
 * [Party Matchmaking](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Party-Matchmaking)
