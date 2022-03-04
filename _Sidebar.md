@@ -17,6 +17,7 @@ Custom Systems
 * [Custom Tamables](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Custom-Tamables)
 * [Daily Tasks](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Daily-Tasks)
 * [Dungeon Overlords and Demigods](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Dungeon-Overlords)
+* [Dungeon Thieving](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Dungeon-Thieving)
 * [Enhancement Crystals](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Enhancement-Crystals)
 * [Evolution Pets](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Evolution-Pets)
 * [For Sale System](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/For-Sale-System)
