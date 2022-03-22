@@ -153,7 +153,7 @@ Toggle your currently selected walkfx on or off.
 ```
 ### [walkfx `effect type`
 ```
-Swap the currently enabled walkfx to another type.
+Swap the currently enabled walkfx to another type.  Ex. [walkfx powerscrolls
 ```
 ### [whatisit
 ```
