@@ -9,6 +9,13 @@ Shard
 * [Referral Rewards](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Referral-Rewards)
 * [Gameplay Rewards](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Gameplay-Rewards)
 
+Customized Core Systems
+
+* [Champion Spawns](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Champion-Spawns)
+* [Housing](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Housing)
+* [Powerscrolls](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Powerscrolls)
+* [Skill System](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Skill-System)
+
 Custom Systems
 
 * [Account Runebook](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Account-Runebook)
@@ -37,10 +44,3 @@ Custom Systems
 * [Town Houses](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Town-Houses)
 * [Town Invasions](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Town-Invasions)
 * [Unearthed Artifacts](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Unearthed-Artifacts.md)
-
-Customized Core Systems
-
-* [Champion Spawns](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Champion-Spawns)
-* [Housing](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Housing)
-* [Powerscrolls](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Powerscrolls)
-* [Skill System](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Skill-System)
