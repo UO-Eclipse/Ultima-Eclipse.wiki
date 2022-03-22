@@ -147,6 +147,14 @@ Clear all runes from your account runebook and set them back to the default set 
 ```
 Display the server time.
 ```
+### [walkfx
+```
+Toggle your currently selected walkfx on or off.
+```
+### [walkfx `effect type`
+```
+Swap the currently enabled walkfx to another type.
+```
 ### [whatisit
 ```
 Display the class name of an in-game object.  Useful for scripting, which we allow - even afk.
