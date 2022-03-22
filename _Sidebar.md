@@ -8,6 +8,7 @@ Shard
 * [How To Play](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/How-To-Play)
 * [Referral Rewards](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Referral-Rewards)
 * [Gameplay Rewards](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Gameplay-Rewards)
+* [Custom Player Commands](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Custom-Player-Commands)
 
 Customized Core Systems
 
