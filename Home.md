@@ -12,15 +12,13 @@ Build your own city with our City Landscaping System, tackle some of the hundred
 
 Your First Character Starts With:
 
-* Eclipse Ethereal Mount w/ 9 Unlocked Body Types
+* Eclipse Ethereal Mount w/ 9 Unlocked Body Types (Over 70 ethy types available!)
 * All Skills GM
 * 100 Each Stat
-* 500k Gold
 * Personal Bless Deed
 * Account Runebook (Travel Tool)
 * Full Spellbooks
 * Starter LRC Suit
-* Better Loot +2 Days
 * Drop No Items On Death +2 Days
 * Automatic Resurrection +2 Days
 
