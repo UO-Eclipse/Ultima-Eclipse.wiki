@@ -1,6 +1,7 @@
 <p align="center">
 <img src="https://uoeclipse.com/img/logo-without-subtext.png">
 </p>
+
 ## Welcome to the Ultima Eclipse Wiki!
 
 Eclipse is a free to play, non-pvp, private Ultima Online game server that is loaded with custom features.
