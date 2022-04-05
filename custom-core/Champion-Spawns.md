@@ -4,7 +4,17 @@
 
 *Note:* Since Eclipse is a PvM shard, these spawns are located in T2A Trammel, Tokuno, and Ter Mur.
 
-# How To Start A Spawn
+## Instanced Champion Spawns
+
+We've written our own instance system that allows players to obtain orbs that give them their own private access to spawns with perks included.  These orbs can be found in various reward shops, and the Curiosity Shoppe - which can be found on any public moongate in the lands.  Instanced champion spawn come in many different flavors, including less/more spawn to kill, auto-reactivating spawn, etc.
+
+<p align="center">
+  <img width="407" src="https://uoeclipse.com/img/wiki/privatechampspawn.PNG">
+</p>
+
+
+
+## How To Start A Spawn
 
 ***Step 1:*** Find an altar (*shown below*).  A list of all champion spawns can be found [here](https://www.uoguide.com/Champion_Spawns).
 
@@ -26,7 +36,7 @@
 
 ***Step 4:*** Defeat the champion and you will be rewarded with many rewards!
 
-# Champion Spawn Rewards
+## Champion Spawn Rewards
 
 1. [Powerscrolls](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Powerscrolls) 6x
 2. Gold
