@@ -13,7 +13,7 @@ Shard
 
 Customized Core Systems
 
-* [Champion Spawns](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Champion-Spawns)
+* [Champion Spawns (Instanced/Non-Instanced)](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Champion-Spawns)
 * [Housing](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Housing)
 * [Powerscrolls](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Powerscrolls)
 * [Skill System](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Skill-System)
