@@ -39,7 +39,5 @@ Custom Systems
 * [Relics](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Relics)
 * [Resource Orders](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Resource-Orders)
 * [Rune Crafting](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Rune-Crafting)
-* [Texas Holdem Poker](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Texas-Holdem)
-* [Town Houses](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Town-Houses)
 * [Town Invasions](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Town-Invasions)
 * [Unearthed Artifacts](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Unearthed-Artifacts.md)
