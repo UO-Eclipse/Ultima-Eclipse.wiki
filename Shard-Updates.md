@@ -1,0 +1,153 @@
+# Server Updates By Date (Desc Order)
+
+To see upcoming changes, be sure to check out our #announcements channel on [our discord server](https://discord.gg/U8Xm7Ev23J)!
+
+## 04/05/2022
+
+- Eclipse Ethereal Mount backpacks will now hold infinite weight properly.
+- Eclipse Ethereal Mount backpacks will now obey their Max Item limits as intended.
+- Eclipse Ethereal Mount backpacks will close with movement, like a bank box does.
+- Eclipse Ethereal Mount backpacks will only be accessible while in your backpack.
+- Further issues with infinite backpack weight deeds have been addressed.  They will no longer mess up item count.
+- Staff team automated hourly economy and item stack reports have been cleaned up a good bit.
+- Desolated maps still under development, but they're nearing finish.  New powerscrolls for this system are completed.
+- Added confirmation gump to runebook deletion when they are sub books of others.
+- Mannequin Deeds added back to gold shop.
+- Finished up the Gameplay Points Shop for now
+
+## 03/28/2022
+
+-  2 new customizable plot options in house placement - 3 story Customizable Keep (23x23) and 3 story Customizable Castle (32x32)
+-  Home Landscaping will now validate pieces placed based on being in range of the house foundation, rather than where you're standing in the house.  It will be much less confusing now.
+-  Newly placed homes will now show their landscaping capacity right after house placement.
+-  Auto looter will now loot hides/scales after chopping corpses.
+-  Landscaping items price dropping to 1k gold each.
+-  Instanced Real Estate finally releasing.  You can own any piece of any map as a player home!
+-  Instanced Champion Spawns are available in the Curiosity Shoppe
+-  Fixed Infinite Backpack Weight Perk Deeds
+-  Landscaping system integrated with instanced houses.
+
+## 03/25/2022
+
+- 6 New Spell Systems - Cleric, Bard, Druid, Rogue, Ranger, and Archmage
+
+    Empty books will drop on town invasion middle level mobs.
+
+- Blood Soaked Forge
+
+    Every Demigod boss will leave one forge on it's corpse.  Place these animated (blood spilling, pretty cool) in your home.  You can then add ingots of any type, relic items and rough stones to them to count towards a crafting charge.  Once enough material is placed in your forge, you can double click it to use the charge to craft a Demigod jewel that will receive 3 random skill bonuses at +30 each as well as the stats listed in the photos.
+
+- Auto Looter
+
+    I've rewrote the entire system to include several more options and filters shown in the screenshot.  You can use either automatic or hotkey modes.  Automatic mode loots every 2 seconds, and you can toggle between the two as you wish.  [grab options will access the new menu, but we've also added the commands [autolooter and [autolooter options.
+
+- Town Invasion Updates
+
+    Town Invasions will now occur every 2-3 hours and have all updated mobs, bosses, drops and even some new rare tamables (kill or dismount the bad guy first).  You can get hellhounds, stygian dragons, gorillas, dogs and more.  Mobs will come in different factions such as undead, orcs, mages, etc.  Town bosses will drop the new empty spellbooks and more.
+
+- Storage Keys
+
+    We're bringing in a couple of new keys - ore and imbuing.  We've updated several key item id's (current ones should update at restart).  We're choosing designs that are more appealing to decorators.  Some keys have been recoded to use reflection to populate item store types dynamically.
+
+- Advanced Archery
+
+Check town invasions for advanced bows and new arrow types.  More to come to this system.
+
+## 03/18/2022
+
+-  WalkFx System
+-  Demigods Reworked - look much cooler, more AI types and updated loot tables / rare tamable spawns associated to them
+-  Daily Task issues resolved
+-  New levelable Ethereal Mount with unlockable abilities and mods (everyone will start with one for free)
+-  Tons of new mods for new Ethy system, including ability to change body/hue/abilities
+-  Ram of the Demigod is coming - a new awesome looking mount that acts as a ridable pack animal
+-  Multiple new Ethereal Types - Tornado, Stygian Drake, Giant Gorilla and more
+
+## 03/12/2022
+
+-  Crystal of Enhancement refactored, existing crystals will refactor at restart.  Per suggestions from playerbase.
+-  [grab will now deposit gold directly to your bank
+-  Recovered Artifacts added into loot tables to being the dilute process of relics.  We want them to be more valuable and this is a good start in that direction, while at the same time adding tons and tons of new artifact types. 
+-  Glimmering Chests will have a chance to drop Crystals of Enhancement
+-  Daily System fixed.  Reset will now happen every night at 10pm EST
+-  Daily System will give four hour and one hour warnings to Discord before resetting for the next day's set
+-  Fixed several bugs in the looting system
+-  Player Cities with registered moongates will now show on Public Moongates
+
+## 03/07/2022
+
+-  Champions will drop Crystals of Enhancement more often
+-  Home Landscaping System will be implemented
+-  Stealing from monsters in dungeons at 120+ stealing will have a chance of stealing the mobs secret stash.  This can contain chances at imbuing mats, crystals of enhancement, roughs, treasure tiles and some other unspoken rarities - luck helps chances, and the chances get better scaling stealing from 120-500ish.  Only works in dungeons.  You may also just end up pulling a bad guy out of the ground too, so be careful 😉
+-  Crystal of Enhancement minimum break chance and maximum break chance have been lowered a bit to make them more on par with rune crafting
+-  Advanced Interior Decorator given the option to move Home Landscaping pieces up and down
+-  [runebook menu will give a confirmation on deletion of books and/or book entries
+-  Gear with metal names prefixed, or items with reforging prefix/suffix will display their names properly on both the gear, and in storage key entries
+-  Fixes for many many many teleporters, spawns, mini champs, etc - hundreds if not more squared away 
+
+## 03/05/2022
+
+-  House Vendor Deeds will no longer give an error when purchased in the curiousity shoppe
+-  Leaving poker tables will stop movement and present you with a leave table gump (both gold and ES Holdem)
+-  Bulk Order Books will allow you to add bod's while locked down in your house
+-  Peerless Keys will no longer have timers associated to them, so they won't decay
+-  Evo Pets will gain experience properly when fighting after first hatched
+-  Peerless keys in Bedlam will drop more often 
+-  Peerless keys will no longer expire over time
+-  Daily Task System will be implemented, each character will get three different random tasks to complete for points everyday
+-  Animal Lore stacking made useful - Chance to Instant Bond tamed pets - 10% at 300, 25% at 350, 50% at 400, 75% at 450, 100% at 500
+-  Moving to a dedicated server with 1gb up/down speeds, 32gb ram, 6 core processor - located in Dallas, TX (centeral US)
+-  Gold Raffle Pool number is properly formatted now with commas
+
+## 02/16/2022
+
+-  All dungeon altars are set up
+-  House addons and items should no longer relocate after customizing your home.
+-  House addons do less height checking to see if it can fit in the home.  This is useful for our upcoming custom addons in the Curiosity Shoppe
+-  Curiosity Shoppe added to public moongate.  This shop has several items and limited time items that can be purchased with Eclipse Scrolls by using [purchase
+-  Inscription beyond 105.0 will give bonus less break chance when applying runecrafting runes.  It scales with skill
+-  Two new rune crafting based perks will be added
+-  Level 5+ Treasure Map Chests can contain one/some of hundreds of millions of new jewelry and weaponry items
+-  110 Cartography gives one level bonus treasure, 115 gives 2, 120 gives 3 - At 120, Level 4 chests will have level 7 loot
+-  Cartography powerscrolls added to resource order deed rewards
+
+## 02/08/2022
+
+-  PvM Winner Statues at Britain will no longer show deaths underneath name.
+-  Fixed an issue with Gameplay Rewards dropping uninstantiated items into player bankboxes.  Will also now check for number of items in bank compared to max items it can hold and will revert to attempting a drop into backpack if that's the case.
+-  Nightmares will have a chance to spawn with a minimum of 2 control slots instead of 3.
+-  White Wyrms will have a chance to spawn with a minimum of 3 control slots inead of 4.
+-  Fixed wording in Eclipse Auctions to use scrolls instead of coins.
+-  Fixed item property list cutoff in auction description gump.
+-  Infinite Backpack Weight Perk should work properly.
+-  Evo Dragon's should now gain EP correctly.
+-  Evo Dragon egg drops increased to around 1/40 from 1/200.
+-  Evo Dragon can now drop dust.
+-  New Poker Table will be implemented that allows betting with Eclipse Scrolls.
+-  If you have no active perks, the [perks command will now give a message stating such, instead of no message at all.
+-  New commands added:  [gpp or [gameplaypoints will display your Gameplay Points balance.
+-  Public Moongate Location Added:  Poker Tables - Britain Bank
+-  Huge Treasure Map Update:  Chests will have a chance of containing random decoration items, artifact clothing, rough stones and more
+-  House Banker Deed fixed on the donation shop.
+-  Removed donation shop duplicate entry of Item Bless Deed.
+-  All 8 City Hall Deeds added to Referral Rewards Shop - 5 Points Each 
+
+## 02/07/2022
+
+- Champion Spawn monster spawn radius will be reduced by 10 tiles across the board
+- Min Bid will be fixed in the [auction system
+- Pets will follow faster, it will also now work when using all guard me rather than all follow me (when they aren't attacking)
+- 1st, 2nd, 3rd place top PvMers each week will receive Eclipse Scroll prizes as follows - 500, 200, 100 - this will be updated down the road
+- PvM score boards will no longer show a deaths column, it's irrelevant
+- Relics in the [auction system will now have a 20ES buy now option, min bid still starts at 1
+- Armory will now hold 5000 of each entry type instead of 500
+- Casting will check storage keys for reagents to consume if not wearing LRC
+- Casting Mark without a rune in your pack will attempt to withdraw a blank rune from existing storage keys before bringing target up
+- You can now craft items using resources from your storage keys
+- Ranged weapons will use ammo from storage keys if not present in pack or quiver
+- Poker tables will announce on Discord when a player joins or leaves a table
+- Resource Order Deeds will all now also reward rough stones, the amount scales based on the value of your completed resource order (based on material and amount)
+- Gold Raffle will start at 1,000,000gp , regardless if entries have been made or not
+- More places will allow you to recall/gate in and out of
+- Using [runebook and recalling somewhere will now properly bring your bonded pets with you
+
