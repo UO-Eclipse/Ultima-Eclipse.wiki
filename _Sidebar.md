@@ -39,5 +39,5 @@ Custom Systems
 * [Relics](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Relics)
 * [Resource Orders](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Resource-Orders)
 * [Rune Crafting](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Rune-Crafting)
-* [Town Invasions](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Town-Invasions)
+* [Town Invasions (Faction Based)](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Town-Invasions)
 * [Unearthed Artifacts](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Unearthed-Artifacts.md)
