@@ -17,8 +17,6 @@ For any non-crafter or resource gathering skill you can raise, the powerscrolls 
 
 For any crafting or resource gathering skill you can raise, the powerscrolls can be attained by filling [resource orders](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Resource-Orders), as well as filling [Bulk Order Deeds (BOD's)](https://www.uoguide.com/Bulk_Order_Deed).
 
-# Donating For Powerscrolls
+# Desolate Maps
 
-One last method of acquiring powerscrolls is through [donations](https://uoeclipse.com/donate).  By donating you can use **Eclipse Scrolls** at the **Curiosity Shoppe** and purchase a **Powerscroll Reward Skull** which allows you to select any non-progressive 120 powerscroll.
-
-![Power Scroll Reward Skull](https://uoeclipse.com/img/wiki/powerscrolls.png)
+Powerscrolls obtained in our Desolate maps (very difficult, instanced maps that are covered with chaos and fire), can take your characters skills up to 150 - well beyond that of a normal powerscroll.  Champions on Desolate maps only drop one scroll when they die.  Be very careful, as mobs on desolate maps can range from 5x-10x's the difficulty you're used to in the normal lands.  We offer a desolate version of every map in the game!
