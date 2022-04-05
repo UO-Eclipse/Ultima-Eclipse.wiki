@@ -22,7 +22,6 @@ Custom Systems
 
 * [Account Runebook](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Account-Runebook)
 * [Achievements](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Achievements)
-* [Auction House](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Auction-House)
 * [Custom Tamables](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Custom-Tamables)
 * [Daily Tasks](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Daily-Tasks)
 * [Dungeon Overlords and Demigods](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Dungeon-Overlords)
