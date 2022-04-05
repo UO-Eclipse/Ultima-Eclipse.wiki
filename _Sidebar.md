@@ -23,7 +23,6 @@ Custom Systems
 * [Account Runebook](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Account-Runebook)
 * [Achievements](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Achievements)
 * [Auto Looter](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Grab-System)
-* [Custom Tamables](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Custom-Tamables)
 * [Daily Tasks](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Daily-Tasks)
 * [Dungeon Overlords and Demigods](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Dungeon-Overlords)
 * [Dungeon Thieving](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Dungeon-Thieving)
