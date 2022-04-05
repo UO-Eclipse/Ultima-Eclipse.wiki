@@ -6,7 +6,7 @@ Gameplay points are distributed every four hours to players who are online.  We'
 
 On Eclipse, we want them to mean something a little more.  Not only are several of the veteran rewards available in the shop, but we've added a multitude of custom items that are Gameplay point specific, some are even limited to x number of purchases!
 
-## Better Gameplay Points Perk
+## Better Gameplay Rewards Perk
 
 If you obtain a perk deed for better gameplay rewards, you will receive 4 gameplay points at each interval, rather than the typical 1.  This will allow you to obtain rewards at a faster pace!  You can find these deeds at various reward shops, but also in drops from champions, treasure maps, bosses, and others.
 
