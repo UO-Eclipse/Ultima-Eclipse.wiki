@@ -1,4 +1,4 @@
-# Updates By Date (Desc Order)
+## Updates By Date (Desc Order)
 
 To see upcoming changes, be sure to check out our #announcements channel on [our discord server](https://discord.gg/U8Xm7Ev23J)!
 
