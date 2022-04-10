@@ -15,7 +15,7 @@ Customized Core Systems
 
 * [Champion Spawns (Instanced/Not)](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Champion-Spawns)
 * [Housing / Instanced Real Estate](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Housing-and-Instanced-Real-Estate)
-* [Powerscrolls / Desolate Powerscrolls](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Powerscrolls---Desolate-Powerscrolls)
+* [Powerscrolls / Desolate Powerscrolls](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Powerscrolls-and-Desolate-Powerscrolls)
 
 Custom Systems
 
