@@ -33,7 +33,6 @@ Custom Systems
 * [Landscaping](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Housing-and-Instanced-Real-Estate#landscaping)
 * [Party Matchmaking](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Party-Matchmaking)
 * [Perks](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Perks)
-* [Player Cities and Landscaping](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Player-Cities)
 * [PvM Ranking](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/PvM-Ranking)
 * [Quest Master](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Quest-Master)
 * [Relics](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Relics)
