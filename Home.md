@@ -4,6 +4,8 @@
 
 ## Welcome to the Ultima Eclipse Wiki!
 
+Discord:  https://discord.gg/H7PEjvu
+
 Eclipse is a free to play, non-pvp, private Ultima Online game server that is loaded with custom features.
 
 We feature over 100 million custom artifacts, thousands of custom mobs, champs, peerless and tamables - and that's barely scratching the surface.
