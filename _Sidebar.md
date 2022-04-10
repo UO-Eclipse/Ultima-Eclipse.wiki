@@ -2,6 +2,8 @@
 
 [Ultima Eclipse Website](https://uoeclipse.com)
 
+[Discord Server](https://discord.gg/H7PEjvu)
+
 Shard
 
 * [Updates](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Shard-Updates)
