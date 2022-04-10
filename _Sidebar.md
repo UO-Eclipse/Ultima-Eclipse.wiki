@@ -1,8 +1,6 @@
-[Wiki Home](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki)
-
-[Ultima Eclipse Website](https://uoeclipse.com)
-
-[Discord Server](https://discord.gg/H7PEjvu)
+[Wiki Home](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki)<br>
+[Ultima Eclipse Website](https://uoeclipse.com)<br>
+[Discord Server](https://discord.gg/H7PEjvu)<br>
 
 Shard
 
