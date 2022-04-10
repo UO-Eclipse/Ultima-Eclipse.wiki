@@ -10,7 +10,7 @@ Eclipse is a free to play, non-pvp, private Ultima Online game server that is lo
 
 We feature over 100 million custom artifacts, thousands of custom mobs, champs, peerless and tamables - and that's barely scratching the surface.
 
-Build your own city with our City Landscaping System, tackle some of the hundreds of achievements available, defeat dungeon bosses, participate in daily events and auctions - or choose your own path!
+Build your own city with our Instanced Real Estate system, tackle some of the hundreds of achievements available, defeat dungeon bosses, participate in daily events and auctions - or choose your own path!
 
 Your First Character Starts With:
 
