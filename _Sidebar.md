@@ -23,7 +23,7 @@ Custom Systems
 * [Achievements](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Achievements)
 * [Auto Looter](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Auto-Looter)
 * [Daily Tasks](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Daily-Tasks)
-* [Dungeon Overlords and Demigods](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Dungeon-Overlords)
+* [Dungeon Overlords and Demigods](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Dungeon-Overlords---Demigods)
 * [Dungeon Thieving](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Dungeon-Thieving)
 * [Enhancement Crystals](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Enhancement-Crystals)
 * [For Sale System](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/For-Sale-System)
