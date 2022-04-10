@@ -2,6 +2,16 @@
 
 To see upcoming changes, be sure to check out our #announcements channel on [our discord server](https://discord.gg/U8Xm7Ev23J)!
 
+## 04/10/2022
+
+- Infinite Level 6 Arcane Focus will be added to the Curiosity Shoppe
+- Spellweaving scrolls will be added to the Scribe's storage key
+- Rune Chisels added to tool keys
+- Fixed issue with instance champion spawn Instance Rune deleting at deserialize
+- Lighthouse deeds will now assign account name when purchased from the Curiosity Shoppe
+- Custom spell system scrolls made non-stackable, because they're causing reported issues - not quite sure what'll happen with existing stacked ones, we'll see
+- Autoloot timer brought down to 1 second, instead of 3
+
 ## 04/05/2022
 
 - Eclipse Ethereal Mount backpacks will now hold infinite weight properly.
