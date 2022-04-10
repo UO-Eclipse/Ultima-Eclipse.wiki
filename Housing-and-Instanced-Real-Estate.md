@@ -44,7 +44,7 @@ House commands work throughout your entire instance, and they come with thousand
 
 If there's room, for instance if you own a copy of the city of Luna, you can even place houses inside of your instance!
 
-## Instanced Real Estate Menu
+### Instanced Real Estate Menu
 
 Double click your instance rune to access the instance's "house menu".
 
