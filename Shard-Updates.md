@@ -4,8 +4,8 @@ To see upcoming changes, be sure to check out our #announcements channel on [our
 
 ## 04/10/2022
 
-- Infinite Level 6 Arcane Focus will be added to the Curiosity Shoppe
-- Spellweaving scrolls will be added to the Scribe's storage key
+- Infinite Level 6 Arcane Focus added to the Curiosity Shoppe
+- Spellweaving scrolls added to the Scribe's storage key
 - Rune Chisels added to tool keys
 - Fixed issue with instance champion spawn Instance Rune deleting at deserialize
 - Lighthouse deeds will now assign account name when purchased from the Curiosity Shoppe
