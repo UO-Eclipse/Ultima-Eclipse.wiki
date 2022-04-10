@@ -30,7 +30,7 @@ Custom Systems
 * [Glimmering Chest of Belongings](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Glimmering-Chests)
 * [Gold Raffle](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Gold-Raffle)
 * [Hue Center](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Hue-Center)
-* [Landscaping](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Housing-and-Instanced-Real-Estate)
+* [Landscaping](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Housing-and-Instanced-Real-Estate#landscaping)
 * [Party Matchmaking](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Party-Matchmaking)
 * [Perks](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Perks)
 * [Player Cities and Landscaping](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Player-Cities)
