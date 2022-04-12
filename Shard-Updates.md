@@ -2,6 +2,10 @@
 
 To see upcoming changes, be sure to check out our #announcements channel on [our discord server](https://discord.gg/U8Xm7Ev23J)!
 
+## 04/12/2022
+
+- Gameplay Reward Shop has been updated with several new items, several price cuts, and we've even added Eclipse Scrolls to it
+
 ## 04/10/2022
 
 - Infinite Level 6 Arcane Focus added to the Curiosity Shoppe
