@@ -1,8 +1,9 @@
-# Summary
+## Summary
 
 **Resource Orders** are a turn-in system for resource gatherers. By filling resource requests, one can get rewards ranging from gold to crafting bonus gear to Legendary crafting power scrolls! A player may get one **Resource Order** per account every **30 minutes**.
 
-# How to get started
+
+## How to get started
 
 ***Step 1:*** Find **Jorgen the Resource Gatherer** in Luna Bank and *talk* to him:
 
@@ -26,6 +27,38 @@ He will drop a resource order deed in your backpack.
 
 ***Step 4:*** Turning in **Resource Orders** resets the 30-minute timer on getting another order.  After you turn-in a filled order deed, you may immediately get another by talking to **Jorgen** again. 
 
-# Rewards
+## Special Rewards
 
-*Coming Soon!*
+| Order Value  | Possible Rewards |
+| --------  | ------------------- |
+| 0 - 50,000 gp | Up to 25,000 gp<br>Up to 5 Rough Stones<br>10% random crafting powerscroll (105 - 120)|
+| 50,001 - 90,000 gp | Up to 45,000 gp<br>Up to 9 Rough Stones<br>50% random crafting scroll (105 - 120)<br>75% random piece of Apprentice gear |
+| 90,000 gp + | Up to ~60,000 gp (Max depends on resource and amount)<br>Up to ~15 Rough Stones<br>Up to 15% Portable Forge<br>75% random crafting scroll (110 - 120)<br>30% random piece of Journeyman's gear<br> |
+
+### Possible Powerscroll Types
+
+The powerscroll drops are different than what you will find at any regular ol' champion.  They are as listed:
+
+- Tailoring
+- Blacksmith
+- Fletching
+- Carpentry
+- Inscription
+- Tinkering
+- Imbuing
+- Lumberjacking
+- Mining
+- Cartography
+
+### Apprentice and Journeyman's Gear
+
+There are a total of 102 different Apprentice and Journeyman's gear pieces as possible rewards in the table above (a total of 204 different pieces).  This gear is designed to boost crafter skills, especially when a full suit is obtained!
+
+Apprentice Gear - Adds 5% Crafting Skill
+
+Journeyman's Gear - Adds 10% Crafting Skill
+
+** These pieces can also be further enhanced with Crystals of Enhancement and Rune Crafting
+
+** Gargoyle pieces also drop.
+
