@@ -2,6 +2,45 @@
 
 To see upcoming changes, be sure to check out our #announcements channel on [our discord server](https://discord.gg/U8Xm7Ev23J)!
 
+## 05/17/2022
+
+Checking in this time, since I've been a bit quiet in the background.  We're road mapping some awesome PvM games that we feel are really going to take Eclipse into that top tier department as far as private shards go.  We're planning on having most, if not all of the games on the following list:
+
+- Adventure
+- Assassination
+- Bandits
+- Cats And Dogs
+- Dangerous Prospecting
+- Desolation
+- Drunk Needs A Lift
+- Dungeons
+- Endangered Species
+- Find That Son Of A Bitch
+- Fisherman's Only Glory
+- Hells Kitchen
+- Insane Scalers
+- Instant Spawn From Hell
+- Kingdom Invasion
+- Lost And Found
+- Name The Musician
+- Only Champions
+- Only Demigods
+- Public Disturbance
+- Rescue
+- Quest
+- The Crafters Union
+- Kill X Amounts
+- Tamer Trials
+- Treasure Hunter Trials
+- Trivia
+- Why
+- Zombie Invasion
+- Zoo Breakout
+
+I'll keep everyone updated as games are added/removed from this list but I'm already pretty far into development on the new events framework.  I'm hoping to bring it in with Desolation at the same time.  Getting close!
+
+-  DxMonkey
+
 ## 04/27/2022
 
 -  Ethereal pet stash conflicts removed.  Must be in backpack to use
