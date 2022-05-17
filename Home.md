@@ -12,7 +12,7 @@ We feature over 100 million custom artifacts, thousands of custom mobs, champs, 
 
 Build your own city with our Instanced Real Estate system, tackle some of the hundreds of achievements available, defeat dungeon bosses, participate in daily events and auctions - or choose your own path!
 
-Your First Character Starts With:
+**Your First Character Starts With**
 
 * Eclipse Ethereal Mount w/ 9 Unlocked Body Types (Over 70 ethy types available!)
 * All Skills GM
