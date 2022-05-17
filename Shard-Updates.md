@@ -39,7 +39,7 @@ Checking in this time, since I've been a bit quiet in the background.  We're roa
 
 I'll keep everyone updated as games are added/removed from this list but I'm already pretty far into development on the new events framework.  I'm hoping to bring it in with Desolation at the same time.  Getting close!
 
--  DxMonkey
+`- DxMonkey`
 
 ## 04/27/2022
 
