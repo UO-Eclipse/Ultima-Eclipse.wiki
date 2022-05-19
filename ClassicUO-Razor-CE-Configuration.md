@@ -43,8 +43,10 @@ Open your client by using either the Ultima Eclipse Game Launcher, or by double-
 
 ### If You Use ClassicUO Launcher (classicuoLauncher.exe)
 
-If you launch your game by double clicking ClassicUOLauncher.exe, simply add RazorCE as a plugin from the ClassicUO application.
+Add Razor CE as a plugin from the ClassicUO application.
 
+Windows - https://www.razorce.com/install/windows/
+Linux - https://www.razorce.com/install/linux/
 
 Launch your game client from ClassicUOLauncher.exe.  Razor will appear after you log in to Eclipse.
 
