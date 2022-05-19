@@ -26,7 +26,7 @@ An easy way to know if you did this correctly is to verify that Razor.exe exists
 
 ## Configure ClassicUO
 
-### Ultima Eclipse Game Launcher _or_ ClassicUO.exe
+### If You Use The Ultima Eclipse Game Launcher _or_ ClassicUO.exe
 
 Open `settings.json`, it typically resides in the same directory as your client.exe file for your Eclipse installation.  The file location really depends on your Ultima Online client setup.
 
@@ -41,7 +41,7 @@ Modify or add the example plugins declaration to the bottom of the `settings.jso
 Open your client by using either the Ultima Eclipse Game Launcher, or by double-clicking ClassicUO.exe.  Razor will appear after you log in to Ultima Eclipse.
 
 
-### ClassicUO Launcher 
+### If You Use ClassicUO Launcher (classicuoLauncher.exe)
 
 If you launch your game by double clicking ClassicUOLauncher.exe, simply add RazorCE as a plugin from the ClassicUO application.
 
