@@ -2,7 +2,7 @@
 [Ultima Eclipse Website](https://uoeclipse.com)<br>
 [Discord Server](https://discord.gg/H7PEjvu)<br>
 
-Shard
+**Shard**
 
 * [Updates / Changelog](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Shard-Updates)
 * [Download Game Launcher](https://github.com/UO-Eclipse/Ultima-Eclipse/releases/download/medium-size/ultima-eclipse-mini-launcher.rar)
@@ -10,16 +10,15 @@ Shard
 * [Referral Rewards](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Referral-Rewards)
 * [Gameplay Rewards](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Gameplay-Rewards)
 * [Custom Player Commands](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Custom-Player-Commands)
-
 * [Razor CE Configuration](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/ClassicUO-Razor-CE-Configuration)
 
-Customized Core Systems
+**Customized Core Systems**
 
 * [Champion Spawns (Instanced/Not)](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Champion-Spawns)
 * [Housing / Instanced Real Estate](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Housing-and-Instanced-Real-Estate)
 * [Powerscrolls / Desolate Powerscrolls](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Powerscrolls-and-Desolate-Powerscrolls)
 
-Custom Systems
+**Custom Systems**
 
 * [Account Runebook](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Account-Runebook)
 * [Achievements](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Achievements)
