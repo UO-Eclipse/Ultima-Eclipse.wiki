@@ -1,4 +1,4 @@
-# Configuring Razor Community Edition (Original Style Razor Assistant)
+# Configuring Razor CE For ClassicUO
 
 https://www.razorce.com
 
