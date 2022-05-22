@@ -2,6 +2,17 @@
 
 To see upcoming changes, be sure to check out our #announcements channel on [our discord server](https://discord.gg/U8Xm7Ev23J)!
 
+## 05/22/2022
+
+-  Death animations in champ spawn regions will show 40% less of the time to help reduce lag issues
+-  Minimum time for Auto Looter's Auto Mode will be 4 seconds instead of 1 to help reduce lag issues
+-  Command logging has been disabled - we have many other systems in place for tracking in-game happenings, and it was causing huge lag with I/O file writing (imagine, every single time you grab something)
+-  Wildfire fire animations will show 50% less in champion spawn regions to help reduce lag issues
+-  A lot of the groundwork is laid out for our upcoming Desolation and PvM Game systems - sooooooon!
+-  Welcome To Eclipse starting book text updated to no longer say a care package is in the bank - these were moved to the backpack a long while back, it was an oversight leaving the book the way it is
+-  Updated server core to .net 6.0, recompiled core to target x64 architecture since we've been on a 32bit debug since day one
+
+
 ## 05/17/2022
 
 Checking in this time, since I've been a bit quiet in the background.  We're road mapping some awesome PvM games that we feel are really going to take Eclipse into that top tier department as far as private shards go.  We're planning on having most, if not all of the games on the following list:
