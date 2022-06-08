@@ -10,7 +10,6 @@
 * [Referral Rewards](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Referral-Rewards)
 * [Gameplay Rewards](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Gameplay-Rewards)
 * [Custom Player Commands](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Custom-Player-Commands)
-* [Razor CE Configuration](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/ClassicUO-Razor-CE-Configuration)
 
 **Customized Core Systems**
 
