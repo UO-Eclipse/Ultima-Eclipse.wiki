@@ -1,10 +1,10 @@
 ## Using The Launcher Manually
 
-- Download the launcher [here](https://uoeclipse.com/downloads/launcher/ultima-eclipse-mini-launcher.rar).
-- Extract the .rar file with WinRar or 7zip.
-- Open the .exe launcher file.
-- Click install, then choose the directory for the client to install to.
-- Once installed, click Play and ClassicUO and Razor Enhanced with launch, preconfigured already for Eclipse.
+- Download the launcher [here](https://github.com/UO-Eclipse/Ultima-Eclipse/archive/refs/heads/master.zip).
+- Extract the .zip file with WinRar or 7zip.
+- Open UltimaEclipse.exe.
+- Allow the game to update itself - it's setting everything up for you.
+- Once updated, click the game assistant of your choice to launch Ultima Eclipse
 - Log into the game, the username and password you use will auto create your account, so just use the same info the next time.
 
 ## Using The Launcher via git (recommended)
@@ -12,18 +12,14 @@
 From the command line:
 
 ```
-git clone https://github.com/UO-Eclipse/Ultima-Eclipse.git UOEclipse
+git clone https://github.com/UO-Eclipse/Ultima-Eclipse.git UltimaEclipse
 ```
 ```
-cd UOEclipse
+cd UltimaEclipse
 ```
 ```
-UltimaEclipseLauncher.exe
+UltimaEclipse.exe
 ```
-
-- Click install, then choose the directory for the client to install to.
-- Once installed, click Play and ClassicUO and Razor Enhanced with launch, preconfigured already for Eclipse.
-- Log into the game, the username and password you use will auto create your account, so just use the same info the next time.
 
 ## Updating The Launcher
 
