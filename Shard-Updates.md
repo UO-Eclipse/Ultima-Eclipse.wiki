@@ -2,6 +2,14 @@
 
 To see upcoming changes, be sure to check out our #announcements channel on [our discord server](https://discord.gg/U8Xm7Ev23J)!
 
+## 06/08/2022
+
+We've released a brand new launcher that gives you options on which assistant to use. It also brings in Eclipse v. 1.1.0, which comes with a ton of new art we'll be using soon on new items, gumps and more.
+
+Download the new launcher [here](https://github.com/UO-Eclipse/Ultima-Eclipse/archive/refs/heads/master.zip).
+
+![Ultima Eclipse Game Launcher](https://uoeclipse.com/img/launcher.png)
+
 ## 05/22/2022
 
 -  Death animations in champ spawn regions will show 40% less of the time to help reduce lag issues
