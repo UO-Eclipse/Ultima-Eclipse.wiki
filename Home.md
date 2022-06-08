@@ -25,7 +25,7 @@ Build your own city with our Instanced Real Estate system, tackle some of the hu
 * Automatic Resurrection +2 Days
 
 <p align="center">
-<img src="https://uoeclipse.com/img/launcher.png" alt="Ultima Eclipse Free Server Game Launcher">
+<img src="https://uoeclipse.com/img/launcher.png?v2" alt="Ultima Eclipse Free Server Game Launcher">
 </p>
 
 <p align="center">
