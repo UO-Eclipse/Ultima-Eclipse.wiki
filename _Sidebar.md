@@ -38,5 +38,6 @@
 * [Relics](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Relics)
 * [Resource Orders](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Resource-Orders)
 * [Rune Crafting](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Rune-Crafting)
+* [Spell Systems](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Spell-Systems)
 * [Town Invasions (Faction Based)](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Town-Invasions)
 * [Unearthed Artifacts](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Unearthed-Artifacts.md)
