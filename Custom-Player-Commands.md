@@ -135,6 +135,10 @@ Displays a clone of yourself at the shop, mounted on the targeted Eclipse Ethere
 ```
 Purchase an item that another player has for sale via the [forsale system.
 ```
+### [rerolldailies
+```
+For the cost of 1 daily point, get three new daily tasks for the day.  Only works if all tasks for the day are not completed yet.
+```
 ### [runebook
 ```
 Access your account runebook.  It is a shared menu across all of your characters that lets you travel freely.
