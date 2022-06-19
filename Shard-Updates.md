@@ -2,9 +2,9 @@
 
 To see upcoming changes, be sure to check out our #announcements channel on [our discord server](https://discord.gg/U8Xm7Ev23J)!
 
-## 06/18/2022
+## 06/18/2022 (the one where Dx ignored the shard)
 
-- Desolate Trammel - More info coming shortly
+- Desolate Trammel
 - Desolate Powerscrolls
 - Loot tables for Desolation
 - PvM Ranking Updates - More info coming shortly
