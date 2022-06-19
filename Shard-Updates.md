@@ -7,7 +7,7 @@ To see upcoming changes, be sure to check out our #announcements channel on [our
 - Desolate Trammel
 - Desolate Powerscrolls
 - Loot tables for Desolation
-- PvM Ranking Updates - More info coming shortly
+- PvM Ranking Updates
 - Autoloot timer lowered back to 1 second since lag issues are resolved
 - Cities that get invaded have been adjusted.
 - Treasure map drops from instanced areas will default to the map the instance is derived from
