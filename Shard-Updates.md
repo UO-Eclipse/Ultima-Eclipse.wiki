@@ -2,7 +2,7 @@
 
 To see upcoming changes, be sure to check out our #announcements channel on [our discord server](https://discord.gg/U8Xm7Ev23J)!
 
-## 06/18/2022 (the one where Dx ignored the shard)
+## 06/18/2022
 
 - Desolate Trammel
 - Desolate Powerscrolls
