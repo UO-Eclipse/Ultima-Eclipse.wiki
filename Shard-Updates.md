@@ -2,6 +2,12 @@
 
 To see upcoming changes, be sure to check out our #announcements channel on [our discord server](https://discord.gg/U8Xm7Ev23J)!
 
+## 09/15/2022
+
+- 3 new perks from Curiosity Shoppe - Infinite Health, Infinite Stamina, Infinite Mana - Will be available for ES in increments of 1 Day, 7 Days, 30 Days
+- Mixing up the announcement messages to contain newer information and so they're not so repetitive
+- Spellbooks located inside of a sub container in your backpack will correctly register and allow the use of casting
+
 ## 06/18/2022
 
 - Desolate Trammel
