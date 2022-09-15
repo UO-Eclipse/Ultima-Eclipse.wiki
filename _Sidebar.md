@@ -1,6 +1,7 @@
 [Wiki Home](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki)<br>
 [Ultima Eclipse Website](https://uoeclipse.com)<br>
 [Discord Server](https://discord.gg/H7PEjvu)<br>
+[Community Forums](https://uoeclipse.com/community)<br>
 
 **Shard**
 
