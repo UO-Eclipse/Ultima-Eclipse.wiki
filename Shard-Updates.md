@@ -2,9 +2,11 @@
 
 To see upcoming changes, be sure to check out our #announcements channel on [our discord server](https://discord.gg/U8Xm7Ev23J)!
 
-## 11/11/2022
+## 11/12/2022
 
-All house placements are free after our next restart!
+- Event related messages from in-game will be moved to an event channel in Discord.
+- Placing a home will no longer cost gold.  All homes are included in this update.
+- [PetWorkshop command will now be available to players.  This will allow you to modify your pet's AI, skills, stats, body, mounted body, abilities, and more!
 
 ## 09/15/2022
 
