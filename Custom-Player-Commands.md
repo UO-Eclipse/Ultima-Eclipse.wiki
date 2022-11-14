@@ -123,6 +123,10 @@ Send a private message to a player.
 ```
 Change your account password.
 ```
+### [petworkshop
+```
+Target a pet and open the Pet Workshop.  It allows you to modify many aspects of your pet.
+```
 ### [pick
 ```
 Use a lockpick from your pack if you are carrying one.
