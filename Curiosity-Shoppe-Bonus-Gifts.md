@@ -15,7 +15,6 @@ These bonus gifts are broken down into tiers of item price.  If you reach a tier
 ### 1000 Eclipse Scrolls
 
 * 1000 Luck Deed
-* Universal Dye Tub x 2
 * 500 Rough Stones
 * 30 Million Gold
 
