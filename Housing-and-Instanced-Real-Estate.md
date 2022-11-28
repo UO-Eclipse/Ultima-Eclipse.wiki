@@ -1,4 +1,4 @@
-Housing has had a few updates to not only make things more convenient for home owners, but to give them new features as well!
+Housing has had a few updates to not only make things more convenient for home owners, but to give them new features as well!  Houses placed with a house placement tool are 100% free to players.
 
 ## Number of Houses Per Account
 
@@ -32,7 +32,7 @@ At any time as the house owner, you can double click a landscaping piece that wa
 
 ## Custom Plot Sizes Added
 
-Both custom castle and custom keep plots can be found on the house placement tool.  They're quite expensive, but are also three stories, and come with double the storage of typical Castle or Keep!  The castle is 32x32, and the keep comes as 23x23.
+Both custom castle and custom keep plots can be found on the house placement tool.  They're three stories, and come with double the storage of typical Castle or Keep!  The castle is 32x32, and the keep comes as 23x23.
 
 ![Customizable Castle Plot](https://uoeclipse.com/img/wiki/custom_castle_plot.png)
 
