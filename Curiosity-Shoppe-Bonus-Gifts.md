@@ -12,6 +12,8 @@ These bonus gifts are broken down into tiers of item price.  If you reach a tier
 
 ### 1000 Eclipse Scrolls
 
+
+
 ### 400 Eclipse Scrolls
 
 ### 100 Eclipse Scrolls
