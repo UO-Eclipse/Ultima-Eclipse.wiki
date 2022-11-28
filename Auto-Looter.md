@@ -10,7 +10,7 @@ You can access the options for the auto looter by using the command `[autoloot o
 
 ## Automatic Method
 
-If you choose the automatic method vs. the command, our autolooter will abide by the options you've selected, loot corpses around you every 2 seconds, and even dispose of the corpses.  It really helps in places like champion spawns where the bodies pile up!
+If you choose the automatic method vs. the command, our autolooter will abide by the options you've selected, loot corpses around you every second, and even dispose of the corpses.  It really helps in places like champion spawns where the bodies pile up!
 
 ## Command Method
 
