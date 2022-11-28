@@ -12,6 +12,7 @@
 * [Gameplay Rewards](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Gameplay-Rewards)
 * [Custom Player Commands](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Custom-Player-Commands)
 * [Pet Workshop](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Pet-Workshop)
+* [Curiousity Shoppe Bonus Gifts](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Curiosity-Shoppe-Bonus-Gifts)
 
 **Customized Core Systems**
 
