@@ -2,6 +2,35 @@
 
 To see upcoming changes, be sure to check out our #announcements channel on [our discord server](https://discord.gg/U8Xm7Ev23J)!
 
+## 12/01/2022
+
+- Nightmare training tables set min control slots from 3 down to 2.
+- Dragon and White Wyrms training tables set min control slots from 4 down to 3.
+- Dragon Blood will be added to the Reagent key.
+- Sar rune (damage increase) will now invalidate properties of item it's applied to, so you can see the damage increase bump instantly after applying the rune.
+- Bracers of Alchemical Devastation will now spawn correctly with 35% hit spell, rather than 15%.
+- Eclipse Ethereal Mounts that have unlocked bank access will now have an Open Bankbox context entry when single clicked.
+- Addressed an issue where sometimes a daily task would start off as completed, but not giving credit.  All should always start at 0 now.
+- Metal Container Engraving Tool will now work on Glimmering Chests.
+- Cargo drops will be doubled, beacons will always give cargo.
+- Animal Lore is fixed on Drow Twiddler.
+- Invasion spellbooks will be blessed, and will now drop as blessed.
+- Advanced Interior Decorator will now allow you to raise and lower items in an instanced player home.
+- Plunder Beacon will now give maritime cargo every time - to each player that did damage.
+- All Curiosity Shoppe items sold for ES will add gold to the gold raffle, not just some.  Baseline amount will be 20k gold per 1ES spent.
+- Bonus Gifts from Curiosity Shoppe will be automated (https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Curiosity-Shoppe-Bonus-Gifts)
+- Landscaping items inside of instances will no longer orphan themselves for deletion.
+- Blood Soaked Earrings of the Demigod will have their name corrected.
+- Champ Bash champion spawns will implement better randomization.
+- Champ Bash will now spawn 200 champions throughout the world's dungeons, instead of 100.
+- Shimmering Effusion key drops have been significantly increased.
+- Mobs in Despise can now drop Overlord Skulls.
+- Imbuing will now work on Surge Shield.
+- Peerless corpses will now take 5 minutes longer to decay than normal mobs.
+- New Instanced House Type - Green Acres will be available.
+- Queens Loyalty will no longer be needed to place houses in TerMur, or to use the Queen's Soul Forge.
+- Minimum bidding fixed for Eclipse Auctions
+
 ## 11/12/2022
 
 - Event related messages from in-game will be moved to an event channel in Discord.
