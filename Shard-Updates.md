@@ -2,6 +2,11 @@
 
 To see upcoming changes, be sure to check out our #announcements channel on [our discord server](https://discord.gg/U8Xm7Ev23J)!
 
+## 12/11/2022
+
+-  Heritage Quest will now just convert your race to the quest givers race, and will reward you with a hair restyling deed.  This is being done because of client restrictions with ClassicUO.
+-  While inside of a home instance, advanced home decorators will allow you to raise an item 5x's as much as than when inside of a regular player home.
+
 ## 12/01/2022
 
 - Nightmare training tables set min control slots from 3 down to 2.
