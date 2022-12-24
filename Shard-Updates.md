@@ -2,6 +2,26 @@
 
 To see upcoming changes, be sure to check out our #announcements channel on [our discord server](https://discord.gg/U8Xm7Ev23J)!
 
+## 12/23/2022
+
+- Pinned down the issues causing auto-completed tasks that were giving no credit as completed.
+- Your first use of [rerolldailies each day will no longer cost a daily point to use.  The rest will cost 1 daily point per reroll.
+- Advanced Interior Decorator will now raise items to a max 70 z from the floor in all player homes, rather than just instanced homes.
+- New item for GPP and Curiosity Shoppe: Obelisk Of The Resource Gatherer.  This item will refill charges every 5 minutes, to a maximum of 100.  Double clicking the Obelisk will give you a resource order deed.  You can hold multiple in your home.
+- New item for GPP and Curiosity Shoppe: Obelisk Of Peerless Ingredients.  This item will refill charges every hour, to a maximum of 100.  Double clicking the Obelisk will give you a stack of 2-5 of a random peerless ingredient.  You can hold multiple in your home.
+- New item for GPP and Curiosity Shoppe: Obelisk Of Rune Crafter.  This item will refill charges every four hours, to a maximum of 100.  Double clicking the Obelisk will give you a rough stone.  You can hold multiple in your home.
+- New item for GPP and Curiosity Shoppe: Obelisk Of The Treasure Hunter.  This item will refill charges every 30 minutes, to a maximum of 100.  Double clicking the Obelisk will give you a random treasure map, level 1-7.  You can hold multiple in your home.
+- New item for GPP and Curiosity Shoppe: Obelisk Of The Relic Finder.  This item will refill charges every 2 hours, to a maximum of 100.  Double clicking the Obelisk will give you a random relic gear item.  You can hold multiple in your home.
+- Peerless bosses will have a 1/100 chance of dropping an Obelisk Of Peerless Ingredients.
+- Dark Father will have a 1/100 chance of dropping an Obelisk Of The Relic Finder.
+- Completing a large bulk order will have a 1/500 chance of uncovering an Obelisk Of The Rune Crafter.
+- Pirate Captains will have a 1/100 chance of dropping an Obelisk Of The Treasure Hunter.
+- You can now lock down and secure items anywhere within your landscaping area!  You must use the command from within your home to do so.
+- You can now place house addons anywhere within your landscaping area!
+- New Command: [KeyLabel "My Label Text" - This will allow you to add a label to any storage key inside of your home.  [KeyLabel "" will clear the label.
+- Steward access issue has been addressed, it will now function as expected.
+- Eclipse Auctions bot will now post some daily deals from surplus of the Curiosity Shoppe.  Storage keys, the rare master key, and an assortment of blood soaked surplus jewels found around the shop.  Low reserves, so check back daily with [auction!  Auctions will announce in #events.
+
 ## 12/11/2022
 
 -  Heritage Quest will now just convert your race to the quest givers race, and will reward you with a hair restyling deed.  This is being done because of client restrictions with ClassicUO.
