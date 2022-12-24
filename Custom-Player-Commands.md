@@ -84,7 +84,7 @@ See all available commands.
 ```
 See how many hue credits you have available.  These are used at the Hue Center, so you can dye your items any color you wish.
 ```
-### [KeyLabel "My Label Text"
+### [keylabel "My Label Text"
 ```
 Label a storage key with the text provided.
 ```
