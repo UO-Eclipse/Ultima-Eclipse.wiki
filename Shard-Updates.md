@@ -2,6 +2,13 @@
 
 To see upcoming changes, be sure to check out our #announcements channel on [our discord server](https://discord.gg/U8Xm7Ev23J)!
 
+## 01/03/2023
+
+- More descriptive context on Obelisks.  They recharge one charge each duration, not completely recharge.
+- Rerolling daily tasks for the first time for free will now work even with 0 daily points obtained.
+- Obelisks will now be accessible from instanced homes.
+- Storage keys that are normally accessible in player homes will now be accessible inside of instanced homes.
+
 ## 12/23/2022
 
 - Pinned down the issues causing auto-completed tasks that were giving no credit as completed.
