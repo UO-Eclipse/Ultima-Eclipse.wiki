@@ -21,13 +21,13 @@ Petri Dish is used to bioengineer a pet from DNA Samples that you collect.  Petr
 ### Petri Dish Properties
 
 - Creature Type
-- Power
-- Max Power
-- Enhanced
-- Fortified
-- Precise
-- Agile
-- Disease Resistance
+- Power - The influencer on the amount of bonuses given when the pet created levels up.
+- Max Power - The maximum power the Petri Dish can obtain.
+- Enhanced - The pet created will gain XP more quickly than usual.
+- Fortified - The pet created will be given bonus strength.
+- Precise - The pet created will be given bonus intelligence.
+- Agile - The pet created will be given bonus dexterity.
+- Disease Resistance - This will determine how often contamination happens in the bioengineering process.
 
 ### Preparing a Petri Dish For Creating Life
 
