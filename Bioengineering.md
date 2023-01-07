@@ -9,7 +9,7 @@ DNA Samples come in the following varieties:
 - Bodily Fluids
 - Skin Flaking
 
-These can be found in creature loot.  When hovered over a DNA Sample, the creature type is listed below it's name.  It will take several DNA samples to bioengineer a pet, so collect these as wanted.
+These can be found in creature loot, and from any creature you can kill (even champions).  When hovered over a DNA Sample, the creature type is listed below it's name.  It will take several DNA samples to bioengineer a pet, so collect these as wanted/needed.
 
 ## Petri Dish
 
@@ -26,8 +26,18 @@ Petri Dish is used to bioengineer a pet from DNA Samples that you collect.  Petr
 - Agile
 - Disease Resistance
 
-
-
 ## Petri Dish Upgrades
 
+Coming soon.
 
+## Pet Generations
+
+Coming soon.
+
+## Pet Breeding
+
+Coming soon.
+
+## Pet Special Abilities
+
+Coming soon.
