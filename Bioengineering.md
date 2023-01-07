@@ -17,6 +17,7 @@ Petri Dish is used to bioengineer a pet from DNA Samples that you collect.  Petr
 
 ### Petri Dish Properties
 
+- Creature Type
 - Power
 - Max Power
 - Enhanced
