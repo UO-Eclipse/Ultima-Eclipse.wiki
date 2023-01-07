@@ -29,6 +29,8 @@ Petri Dish is used to bioengineer a pet from DNA Samples that you collect.  Petr
 - Agile - The pet created will be given bonus dexterity.
 - Disease Resistance - This will determine how often contamination happens in the bioengineering process.
 
+Out of being Enhanced, Fortified, Precise, or Agile - a Petri Dish may only be up to two of the listed.
+
 ### Preparing a Petri Dish For Creating Life
 
 Your Petri Dish requires 100 DNA Samples of the same creature type to be ready to create life as your new pet.  Add DNA Samples by doing the following:
