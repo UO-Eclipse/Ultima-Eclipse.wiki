@@ -26,7 +26,11 @@ Petri Dish is used to bioengineer a pet from DNA Samples that you collect.  Petr
 - Agile
 - Disease Resistance
 
-## Petri Dish Upgrades
+### Petri Dish Upgrades
+
+Coming Soon.
+
+### Bioengineering a Pet
 
 Coming soon.
 
