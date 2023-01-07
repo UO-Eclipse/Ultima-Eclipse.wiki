@@ -35,7 +35,7 @@ Your Petri Dish requires 100 DNA Samples of the same creature type to be ready t
 
 ### Contamination
 
-If you Petri Dish becomes contaminated, an already-committed DNA sample in the Petri Dish will die off every minute that passes.  To cure the contamination in a Petri Dish, you must use Antibiotics - by double-clicking the antibiotics, and targeting the contaminated Petri Dish.
+If your Petri Dish becomes contaminated, an already-committed DNA sample in the Petri Dish will die off every minute that passes.  To cure the contamination in a Petri Dish, you must use Antibiotics - by double-clicking the antibiotics, and targeting the contaminated Petri Dish.
 
 ### Petri Dish Upgrades
 
