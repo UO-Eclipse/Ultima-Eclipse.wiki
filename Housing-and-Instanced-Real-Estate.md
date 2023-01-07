@@ -22,7 +22,7 @@ Landscaping limits can be increased with deeds found throughout our world.  The 
 
 ### Adding Landscaping Items To House and Yard
 
-The landscaping menu can be accessed under the Customize section of your player home's house menu.  Each piece placed has a cost, which shows at the bottom of the menu before it is placed.
+The landscaping menu can be accessed under the Customize section of your player home's house menu.  Each piece placed has a cost, which is displayed on the right side of the Landscaping system.
 
 ![Player House Landscaping Menu](https://uoeclipse.com/img/wiki/landscaping_menu.png)
 
