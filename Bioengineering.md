@@ -26,6 +26,17 @@ Petri Dish is used to bioengineer a pet from DNA Samples that you collect.  Petr
 - Agile
 - Disease Resistance
 
+### Preparing a Petri Dish For Creating Life
+
+Your Petri Dish requires 100 DNA Samples of the same creature type to be ready to create life as your new pet.  Add DNA Samples by doing the following:
+
+- Double-click the DNA Sample, and target the Petri Dish.  It must be either empty, or of the same creature type for it to work.
+- Upon committing the DNA Sample to the Petri Dish, the Petri Dish's disease resistance will be tested against contamination.
+
+### Contamination
+
+If you Petri Dish becomes contaminated, an already-committed DNA sample in the Petri Dish will die off every minute that passes.  To cure the contamination in a Petri Dish, you must use Antibiotics - by double-clicking the antibiotics, and targeting the contaminated Petri Dish.
+
 ### Petri Dish Upgrades
 
 Coming Soon.
