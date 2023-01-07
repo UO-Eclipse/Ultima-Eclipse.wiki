@@ -25,6 +25,7 @@
 * [Account Runebook](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Account-Runebook)
 * [Achievements](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Achievements)
 * [Auto Looter](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Auto-Looter)
+* [Bioengineering Levelable Pets](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Bioengineering)
 * [Champ Bash](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Champ-Bash)
 * [Daily Tasks](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Daily-Tasks)
 * [Dungeon Overlords and Demigods](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Dungeon-Overlords---Demigods)
