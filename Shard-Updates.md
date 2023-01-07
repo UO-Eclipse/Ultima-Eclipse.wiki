@@ -2,6 +2,19 @@
 
 To see upcoming changes, be sure to check out our #announcements channel on [our discord server](https://discord.gg/U8Xm7Ev23J)!
 
+## 01/07/2023
+
+Our new landscaping revamp is now live.  Every single item in the game is now available for you to customize your home, yard, or instance with!
+
+-  Still accessible via your house sign or instance rune, under Custom -> Landscaping.
+-  Revamped the entire interface, so that you can jump to specific pages and scroll through them easily.
+-  You can now save favorite items, accessible via it's own tab, just click the button by "Favorites".
+-  You can now access the system via the `[Landscaping` command.
+-  Hundreds of new art pieces have been added, now all available in the Landscaping system (check pages 338-348ish).
+-  This brought in around 43,000 items to design your homes and instances with!
+
+![Ultima Eclipse - Landscaping Revamp](https://uoeclipse.com/img/wiki/landscaping_menu.webp)
+
 ## 01/03/2023
 
 - More descriptive context on Obelisks.  They recharge one charge each duration, not completely recharge.
