@@ -6,10 +6,13 @@ Leveling up your pet all the way requires breeding of like-generational pet type
 
 DNA Samples come in the following varieties:
 
+- Semen - Submits 50 DNA Samples to a Petri Dish at a time.  These samples are quite rare.
 - Bodily Fluids - Submits 2 DNA Samples to a Petri Dish at a time.
 - Skin Flaking - Submits 1 DNA Sample to a Petri Dish at a time.
 
-These can be found in creature loot, and from any creature you can kill (even champions).  When hovered over a DNA Sample, the creature type is listed below it's name.  It will take several DNA samples to bioengineer a pet, so collect these as wanted/needed.
+DNA Samples can be found in creature loot, and from any creature you can kill (even champions).  When hovered over a DNA Sample, the creature type is listed below it's name.  It will take several DNA samples to bioengineer a pet, so collect these as wanted/needed.
+
+The more difficult a monster is to kill, the less likely they will drop a DNA Sample to collect.
 
 ## Petri Dish
 
