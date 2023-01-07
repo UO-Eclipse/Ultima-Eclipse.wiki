@@ -6,7 +6,7 @@ Leveling up your pet all the way requires breeding of like-generational pet type
 
 DNA Samples come in the following varieties:
 
-- Semen - Submits 50 DNA Samples to a Petri Dish at a time.  These samples are quite rare.
+- Semen - Submits 50 DNA Samples to a Petri Dish at a time.  These samples are quite rare, sometimes found after mating two pets.
 - Bodily Fluids - Submits 2 DNA Samples to a Petri Dish at a time.
 - Skin Flaking - Submits 1 DNA Sample to a Petri Dish at a time.
 
