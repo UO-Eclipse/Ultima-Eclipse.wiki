@@ -51,23 +51,34 @@ Antibiotics are found in the Alchemy crafting system.  To attempt crafting antib
 - At least 300 Alchemy.
 - At least 120 Forensic Evaluation.
 
-### Creating Life
-
-Once your Petri Dish has all of the required DNA Samples committed, and you are finished upgrading the Petri Dish, simply double click the Petri Dish for a confirmation gump on whether or not you are ready to attempt bioengineering life.
-
-If you are successful, life will be created and you will have a new generation 1 egg in your backpack.  If you fail at bioengineering, your Petri Dish will become contaminated.
-
 ### Petri Dish Upgrades
 
 Coming Soon.
 
-## Pet Generations
+
+### Creating Life
+
+Once your Petri Dish has all of the required DNA Samples committed, and you are finished upgrading the Petri Dish, simply double click the Petri Dish for a confirmation gump on whether or not you are ready to attempt bioengineering life.
+
+If you are successful, life will be created and your new pet will be spawned beside you.  If you fail at bioengineering, your Petri Dish will become contaminated.
+
+Life created through Bioengineering adheres to the following:
+
+- Instantly bonds with you.
+- Requires 120 Animal Taming as a baseline for controlling.
+- Starts at Generation 1, Level 1.
+
+#### Leveling Your Pet
+
+Coming soon.
+
+#### Pet Generations
 
 Each time your bioengineered pet reaches level 100, they are eligible to breed with the same creature type, of the same generation.  When a new generation is started, the pet goes back to level 1.
 
 The maximum generation a pet can achieve is 5.
 
-### Pet Abilities
+#### Pet Abilities
 
 Your bioengineered pet gets one ability point to spend, per generation, once level 100 is achieved for that generation.  Some greater abilities cost more than one ability point to unlock, so it may be wise to save the points until you've reached the generation for your goals of your pet.
 
