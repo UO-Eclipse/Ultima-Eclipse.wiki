@@ -56,12 +56,22 @@ Coming Soon.
 
 ## Pet Generations
 
-Coming soon.
+Each time your bioengineered pet reaches level 100, they are eligible to breed with the same creature type, of the same generation.  When a new generation is started, the pet goes back to level 1.
 
-## Pet Breeding
+The maximum generation a pet can achieve is 5.
 
-Coming soon.
+### Pet Abilities
 
-## Pet Special Abilities
+Your bioengineered pet gets one ability point to spend, per generation, once level 100 is achieved for that generation.  Some greater abilities cost more than one ability point to unlock, so it may be wise to save the points until you've reached the generation for your goals of your pet.
+
+Since your pet can only achieve generation 5, it can only ever have a maximum of 5 ability points to spend.
+
+#### Available Abilities
+
+- Area Peace (cost: 3 ability points)
+
+More to come...
+
+### Breeding Your Pet
 
 Coming soon.
