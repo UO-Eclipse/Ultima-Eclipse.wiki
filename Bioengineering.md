@@ -44,6 +44,12 @@ If your Petri Dish becomes contaminated, an already-committed DNA sample in the 
 
 If contamination kills every committed DNA Sample in the Petri Dish, the Petri Dish will be destroyed.
 
+### Creating Life
+
+Once your Petri Dish has all of the required DNA Samples committed, and you are finished upgrading the Petri Dish, simply double click the Petri Dish for a confirmation gump on whether or not you are ready to attempt bioengineering life.
+
+If you are successful, life will be created and you will have a new generation 1 egg in your backpack.  If you fail at bioengineering, your Petri Dish will become contaminated.
+
 ### Petri Dish Upgrades
 
 Coming Soon.
