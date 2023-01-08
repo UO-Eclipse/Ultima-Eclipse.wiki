@@ -44,6 +44,13 @@ If your Petri Dish becomes contaminated, an already-committed DNA sample in the 
 
 If contamination kills every committed DNA Sample in the Petri Dish, the Petri Dish will be destroyed.
 
+#### Crafting Antibiotics
+
+Antibiotics are found in the Alchemy crafting system.  To attempt crafting antibiotics, you'll need:
+
+- At least 300 Alchemy.
+- At least 120 Forensic Evaluation.
+
 ### Creating Life
 
 Once your Petri Dish has all of the required DNA Samples committed, and you are finished upgrading the Petri Dish, simply double click the Petri Dish for a confirmation gump on whether or not you are ready to attempt bioengineering life.
