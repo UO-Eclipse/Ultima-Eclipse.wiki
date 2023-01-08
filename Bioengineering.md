@@ -68,7 +68,7 @@ Since your pet can only achieve generation 5, it can only ever have a maximum of
 
 #### Available Abilities
 
-- Area Peace (cost: 3 ability points)
+- Passive Area Peace (cost: 3 ability points)
 
 More to come...
 
