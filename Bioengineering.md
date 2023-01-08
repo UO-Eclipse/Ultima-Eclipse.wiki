@@ -12,7 +12,7 @@ DNA Samples come in the following varieties:
 
 DNA Samples can be found in creature loot, and from any creature you can kill (even champions).  When hovered over a DNA Sample, the creature type is listed below it's name.  It will take several DNA samples to bioengineer a pet, so collect these as wanted/needed.
 
-The more difficult a monster is to kill, the less likely they will drop a DNA Sample to collect.
+DNA Samples can be found on roughly 1/200 corpses.
 
 ## Petri Dish
 
