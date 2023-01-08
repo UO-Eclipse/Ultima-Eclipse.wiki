@@ -86,7 +86,13 @@ Since your pet can only achieve generation 5, it can only ever have a maximum of
 
 #### Available Abilities
 
-- Passive Area Peace (cost: 3 ability points)
+##### Frost Wave (cost: 2 ability points)
+
+Will occasionally cast a frost wave attack that will freeze foes in place for 5 seconds.
+
+##### Passive Area Peace (cost: 3 ability points)
+
+Will occasionally use peacemaking on all creatures within a 10 tile radius at once.
 
 More to come...
 
