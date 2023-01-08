@@ -54,10 +54,6 @@ If you are successful, life will be created and you will have a new generation 1
 
 Coming Soon.
 
-### Bioengineering a Pet
-
-Coming soon.
-
 ## Pet Generations
 
 Coming soon.
