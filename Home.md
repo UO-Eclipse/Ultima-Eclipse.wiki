@@ -31,5 +31,9 @@ Build your own city with our Instanced Real Estate system, tackle some of the hu
 </p>
 
 <p align="center">
+<img src="https://uoeclipse.com/img/landscaping_revamped.png" alt="Ultima Online Eclipse Landscaping System">
+</p>
+
+<p align="center">
 <img src="https://uoeclipse.com/img/ethy-body-options.png" alt="Free Ethereal Mounts In Ultima Online">
 </p>
