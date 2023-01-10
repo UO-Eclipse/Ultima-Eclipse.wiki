@@ -4,6 +4,8 @@
 
 ## Welcome to the Ultima Eclipse Wiki!
 
+Website:  https://uoeclipse.com
+
 Discord:  https://discord.gg/H7PEjvu
 
 Eclipse is a free to play, non-pvp, private Ultima Online game server that is loaded with custom features.
@@ -25,7 +27,7 @@ Build your own city with our Instanced Real Estate system, tackle some of the hu
 * Automatic Resurrection +2 Days
 
 <p align="center">
-<img src="https://uoeclipse.com/img/launcher.png?v2" alt="Ultima Eclipse Free Server Game Launcher">
+<img src="https://user-images.githubusercontent.com/2341699/209452033-310d40b4-22c1-46ed-b2ee-d125ed93351c.png" alt="Ultima Eclipse Free Server Game Launcher">
 </p>
 
 <p align="center">
