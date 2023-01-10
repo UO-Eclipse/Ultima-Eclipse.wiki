@@ -34,7 +34,7 @@ Our easy to use game launcher sets everything you need up, with three assistant 
 
 Landscape your own homes and cities with over 42,000 items available to use!
 <p align="center">
-<img src="https://uoeclipse.com/img/landscaping_revamped.PNG" alt="Ultima Online Eclipse Landscaping System">
+<img src="https://uoeclipse.com/img/landscaping_revamped_custom.PNG" alt="Ultima Online Eclipse Landscaping System">
 </p>
 
 Start with all skills GM, and a free Eclipse Ethereal Mount with 9 body mods unlocked for free!
