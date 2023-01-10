@@ -14,7 +14,7 @@ Use the `[myhouses` command in-game to manage your player homes.  You can travel
 
 Each home that is placed on Eclipse comes with a standard 2-tile "yard" and a landscaping capacity of 10.  At any time, you can see your house's landscaping limits by hovering it's sign.
 
-![Player House Landscaping Information](https://uoeclipse.com/img/wiki/landscaping_info.png)
+![Player House Landscaping Information](https://uoeclipse.com/img/landscaping_revamped.PNG)
 
 ## Increasing Size and Capacity
 
