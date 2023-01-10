@@ -26,13 +26,19 @@ Build your own city with our Instanced Real Estate system, tackle some of the hu
 * Drop No Items On Death +2 Days
 * Automatic Resurrection +2 Days
 
+Our easy to use game launcher sets everything you need up, with three assistant options - including AssistUO, Razor and Razor Enhanced!
+
 <p align="center">
 <img src="https://user-images.githubusercontent.com/2341699/209452033-310d40b4-22c1-46ed-b2ee-d125ed93351c.png" alt="Ultima Eclipse Free Server Game Launcher">
 </p>
 
+Landscape your own homes and cities!
+
 <p align="center">
 <img src="https://uoeclipse.com/img/landscaping_revamped.PNG" alt="Ultima Online Eclipse Landscaping System">
 </p>
+
+Start with all skills GM, and a free Eclipse Ethereal Mount with 9 body mods unlocked for free!
 
 <p align="center">
 <img src="https://uoeclipse.com/img/ethy-body-options.png" alt="Free Ethereal Mounts In Ultima Online">
