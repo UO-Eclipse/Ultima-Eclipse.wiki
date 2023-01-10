@@ -32,8 +32,7 @@ Our easy to use game launcher sets everything you need up, with three assistant 
 <img src="https://user-images.githubusercontent.com/2341699/209452033-310d40b4-22c1-46ed-b2ee-d125ed93351c.png" alt="Ultima Eclipse Free Server Game Launcher">
 </p>
 
-Landscape your own homes and cities!
-
+Landscape your own homes and cities with over 42,000 items available to use!
 <p align="center">
 <img src="https://uoeclipse.com/img/landscaping_revamped.PNG" alt="Ultima Online Eclipse Landscaping System">
 </p>
