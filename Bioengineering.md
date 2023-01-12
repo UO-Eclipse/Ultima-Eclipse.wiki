@@ -28,6 +28,8 @@ Petri Dish is used to bioengineer a pet from DNA Samples that you collect.  Petr
 - Precise - The pet created will be given bonus intelligence.
 - Agile - The pet created will be given bonus dexterity.
 - Disease Resistance - This will determine how often contamination happens in the bioengineering process.
+- Estrogen - More estrogen in your Petri Dish will give better odds of the crafted pet to be female.
+- Testosterone - More testosterone in your Petri Dish will give better odds of the crafted pet to be male.
 
 Out of being Enhanced, Fortified, Precise, or Agile - a Petri Dish may only be up to two of the listed.
 
@@ -58,9 +60,11 @@ Coming Soon.
 
 ### Creating Life
 
-Once your Petri Dish has all of the required DNA Samples committed, and you are finished upgrading the Petri Dish, simply double click the Petri Dish for a confirmation gump on whether or not you are ready to attempt bioengineering life.
+Once your Petri Dish has all of the required DNA Samples committed, and you are finished upgrading the Petri Dish, simply double click the Petri Dish.
 
-If you are successful, life will be created and your new pet will be spawned beside you.  If you fail at bioengineering, your Petri Dish will become contaminated.
+If you are successful, a pet egg will be created and will appear in your backpack, ready to hatch.  If you fail at bioengineering, your Petri Dish will become contaminated.
+
+With your pet egg, you have a choice.  You can double click it to create your new pet, or you can sell it to other players!
 
 Life created through Bioengineering adheres to the following:
 
@@ -70,7 +74,7 @@ Life created through Bioengineering adheres to the following:
 
 #### Leveling Your Pet
 
-Coming soon.
+To level your pet up, simply kill monsters with it.  When your pet gains xp, it will show above your pet's head.  When your pet levels up, you will see an effect, and your pet's stats and skills will adjust based on the path set by it's Petri Dish (Fortified, Agile, or Precise).
 
 #### Pet Generations
 
