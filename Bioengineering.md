@@ -60,7 +60,7 @@ Your Petri Dish can have up to two upgrades of the following:
 #### Enhanced
 The pet gains xp twice as fast.  
 
-Implemented by adding a `Petri Dish Augment (Enhance)` to your petri dish.
+Implemented by adding a `Petri Dish Augment (Enhanced)` to your petri dish.
 
 #### Fortified 
 The pet starts with greater strength, hits, parrying, and wrestling.  
