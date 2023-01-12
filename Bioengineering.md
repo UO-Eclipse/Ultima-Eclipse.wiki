@@ -58,16 +58,24 @@ Antibiotics are found in the biocrafting crafting menu.  To attempt crafting ant
 Your Petri Dish can have up to two upgrades of the following:
 
 #### Enhanced
-The pet gains xp twice as fast.  Implemented by adding a `Petri Dish Augment (Enhance)` to your petri dish.
+The pet gains xp twice as fast.  
+
+Implemented by adding a `Petri Dish Augment (Enhance)` to your petri dish.
 
 #### Fortified 
-The pet starts with greater strength, hits, parrying, and wrestling.  Implemented by adding a `Petri Dish Augment (Fortified)` to your petri dish.
+The pet starts with greater strength, hits, parrying, and wrestling.  
+
+Implemented by adding a `Petri Dish Augment (Fortified)` to your petri dish.
 
 #### Agile 
-The pet starts with greater dexterity, tactics and anatomy.  Implemented by adding a `Petri Dish Augment (Agile)` to your petri dish.
+The pet starts with greater dexterity, tactics and anatomy.  
+
+Implemented by adding a `Petri Dish Augment (Agile)` to your petri dish.
 
 #### Precise 
-The pet starts with greater intelligence, evaluating intelligence and meditation.  Implemented by adding a `Petri Dish Augment (Precise)` to your petri dish.
+The pet starts with greater intelligence, evaluating intelligence and meditation.  
+
+Implemented by adding a `Petri Dish Augment (Precise)` to your petri dish.
 
 ### Creating Life
 
