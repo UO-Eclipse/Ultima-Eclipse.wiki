@@ -2,6 +2,18 @@
 
 To see upcoming changes, be sure to check out our #announcements channel on [our discord server](https://discord.gg/U8Xm7Ev23J)!
 
+## 01/26/2023
+
+- Champions spawned specifically for Champ Bash will no longer drop powerscrolls or primers.
+- Champ Bash will spawn 100 champions randomly, instead of 200.
+- Bone Demon will now always drop an extra golden skull on it's corpse, regardless if quest is being done or not.
+- Bioengineering almost completed - more information here: https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Bioengineering
+- More work being done for the upcoming Reality Rift release.
+- Medusa egg chance from nests increased 10 fold.
+- Obelisk of Peerless Ingredients can now give medusa eggs (rare serpent egg).
+- [rerolldailies command will no longer give broken tasks to complete.
+- Lord Oaks will no longer spawn in champ bash.
+
 ## 01/07/2023
 
 Our new landscaping revamp is now live.  Every single item in the game is now available for you to customize your home, yard, or instance with!
