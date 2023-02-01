@@ -77,6 +77,16 @@ The pet starts with greater intelligence, evaluating intelligence and meditation
 
 Implemented by adding a `Petri Dish Augment (Precise)` to your petri dish.
 
+*The above augments are created using a Bioengineering Kit, and require at least 300 alchemy to craft.
+
+### Augment of Power
+
+Like the above Petri Dish upgrades, augments of power can be applied, but do not count towards the two-count limit like the others.  You can apply up to 5 Petri Dish Augment (Power).  The higher the power applied to the Petri Dish, the higher the scaler for skills/stats will be for your pet when it levels up.
+
+#### How To Obtain
+
+Augments of Power drop on a dungeon overlord's corpse, only if it Demigod level.  One augment will drop for each Demigod slain.
+
 ### Creating Life
 
 Once your Petri Dish has all of the required DNA Samples committed, and you are finished upgrading the Petri Dish, simply double click the Petri Dish.
