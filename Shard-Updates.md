@@ -2,6 +2,21 @@
 
 To see upcoming changes, be sure to check out our #announcements channel on [our discord server](https://discord.gg/U8Xm7Ev23J)!
 
+## 02/01/2023
+
+- Champ spawn regions will no longer drop treasure of tokuno artifacts, though, it will still award points.
+- New Event: Scalis Attack at the Docks - Every 4 hours, for thirty minutes, a wave of scalis will attack the docks at Buc's Den!  This is meant to be a new(ish) player level event, that can introduce them to champions.
+- Extended our events system so that I can do things like waves of different spawns in intervals much easier than hard coding them every time.
+- Big Fish can now weigh up to 10 times as much.
+- New Event: Eclipse Fishing Tournament - Tournaments will run every 6 hours - the player to catch the heaviest fish in the alotted 45 minute time will win a nice care package!  The care package has a 5% chance of yielding an Ugly Stik GX2!  Each package also comes with 10 Level 7 treasure maps, and 10 level 4 SOS's. Each package also comes with a new Half Apron of The Fishing Champion that has 400 luck, between 50-100 of either SDI, DI, or 50-100 lower ammo cost, or a 300 luck boost bonus - then a 20 point skill boost in one of 34 different skills!
+- New Event: Eclipse Taming Tournament - Tournament will run every 3 hours - the player to tame the creature with the most combined strength, dexterity, intelligence and hit points will win a nice care package!  Each package comes with a new set of sandals named Spurs of The Taming Champion that have 400 luck, between 50-100 of either SDI, DI, or 50-100 lower ammo cost, or a 300 luck boost bonus - then a 20 point skill boost in one of 34 different skills!  There is also a 2% chance of it awarding a pet leash!
+- Changing it so that events have their own Discord Bot Names, so you may ignore some without ignoring them all.
+- New Event: The Drunken Noble - Players will have 20 minutes to find the drunken noble, and take them to their destination, before the guards catch on and take them to jail for public drunkeness!  Prize package comes with 200-1000 pvm points, 5-10 rough stones, and 40k gp!
+- Player vendors and commission player vendors can now be placed anywhere in an instanced home, by the instance owner.
+- Alchemy powerscrolls can now be obtained by completing resource orders.
+- [KeyLabel command will now work inside of an instance you own.
+- You can now place mannequins inside of instanced real estate that you own.
+
 ## 01/26/2023
 
 - Champions spawned specifically for Champ Bash will no longer drop powerscrolls or primers.
