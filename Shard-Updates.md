@@ -2,6 +2,15 @@
 
 To see upcoming changes, be sure to check out our #announcements channel on [our discord server](https://discord.gg/U8Xm7Ev23J)!
 
+## 02/06/2023
+
+- Eclipse Taming Tournament will now announce the winner at the end of the event.
+- Corrected one of the JSON api writers on the admin side of things, could have potentially cause some lag when hung up.
+- Corrected some potential lag issues with our Security Suite that looks for unusual stacks of items, such as eclipse scrolls and rough stones.
+- The Drunken Noble will now give which map they are located, but still not the exact city.
+- Gold Raffle gump fixed to display the 10k per entry price.
+- Gold Raffle will now only allow up to 100 entries per character.
+
 ## 02/01/2023
 
 - Champ spawn regions will no longer drop treasure of tokuno artifacts, though, it will still award points.
