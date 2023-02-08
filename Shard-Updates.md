@@ -2,6 +2,21 @@
 
 To see upcoming changes, be sure to check out our #announcements channel on [our discord server](https://discord.gg/U8Xm7Ev23J)!
 
+## 02/08/2023
+
+- Ugly Stik GX2 can now be assigned from 5-30 fishing skill bonus.
+- Weapon and Enhanced Weapon keys default sort entries will now be: Req. Skill, Spell Channeling, Damage Inc, Spell Damage Inc., Swing Speed Inc.
+- Armor and enhanced armor keys default sort entries will now be: IsRelic, SDI, DI, SSI, and resistances.
+- Armory and Enhanced Armory will abide by the above as well, including the new Relic sort entry.
+- During Champ Bash, only champions killed with the title "(Champ Bash)" will count as points.
+- Champ Bash will now spawn 80 champions instead of 100.
+- Reworked the List of mobiles Champ Bash uses to help iteration lag.
+- Reworked the List of mobiles The Drunken Noble uses to help iteration lag.
+- Reworked the List of mobiles Fleeing Fugitive uses to help iteration lag.
+- Fleeing Fugitive intermission time increased to every 2 hours instead of 30 minutes.  They were running far too often.
+- The Drunken Noble will now run every 4 hours instead of every 2 hours.
+- Killing a Champ Bash champion now has a 10% chance of giving you a participation reward - 1-3 rough stones and 40k gold.
+
 ## 02/06/2023
 
 - Eclipse Taming Tournament will now announce the winner at the end of the event.
