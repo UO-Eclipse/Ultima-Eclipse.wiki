@@ -131,4 +131,6 @@ More to come...
 
 ### Breeding Your Pet
 
-Coming soon.
+To breed your pet and get the next generation egg, use the command `[biobreed`, and then target your pet, then target a second pet of the same creature type, same generation and same level.  The owner of both pets will receive an egg, and if one player owns both pets - they get both eggs.
+
+
