@@ -2,6 +2,16 @@
 
 To see upcoming changes, be sure to check out our #announcements channel on [our discord server](https://discord.gg/U8Xm7Ev23J)!
 
+## 02/24/2023
+
+- Lots of junk loot removed.
+- Regular items that do drop, can now drop with up to 8 properties instead of 5.
+- Glimmering Chests have been given a loot boost at each level.
+- Glimmering Chests can now go up to level 5.
+- Primers will drop much less often at champion spawns.
+- Unearthed Artifacts can now drop with between 6-10 properties.
+- Further disabled a lot of logging that was happening in the background.
+
 ## 02/08/2023
 
 - Ugly Stik GX2 can now be assigned from 5-30 fishing skill bonus.
