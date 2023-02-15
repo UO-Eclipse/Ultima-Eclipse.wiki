@@ -44,3 +44,26 @@ We offer a small variety of Donation pets in the Curiosity Shoppe.  Here are the
 | Min. Tame Skill | 92.1  |
 | Ridable | No  |
 | Special Ability | Dragon Breath |
+
+## Dread Dragon
+
+| Skill/Stat  | Value |
+| ------------- | ------------- |
+| AI Type | Melee  |
+| Str  | 1722-1850 |
+| Dex  | 192-210 |
+| Int | 320-450 |
+| Hits | 24340 |
+| Damage | 48-52  |
+| Damage Type | Physical (100)  |
+| Physical Resist | 70  |
+| Fire Resist | 70 |
+| Cold Resist | 70  |
+| Poison Resist | 70  |
+| Energy Resist | 70  |
+| Virtual Armor | 70 |
+| Skills | Evaluating Intelligence (120), Magery (120), Magic Resist (120), Tactics (120), Wrestling (120), Necromancy (120), Spirit Speak (120), Healing (120), Anatomy (120), Meditation (120) |
+| Control Slots | 2  |
+| Min. Tame Skill | 92.1  |
+| Ridable | Yes |
+| Special Ability | Dragon Breath, Heal |
