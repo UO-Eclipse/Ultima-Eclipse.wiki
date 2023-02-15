@@ -23,6 +23,29 @@ We offer a small variety of Donation pets in the Curiosity Shoppe.  Here are the
 | Ridable | No  |
 | Special Ability | Heal |
 
+## Wraith Ant
+
+| Skill/Stat  | Value |
+| ------------- | ------------- |
+| AI Type | Melee  |
+| Str  | 196-220 |
+| Dex  | 101-125  |
+| Int | 36-60  |
+| Hits | 675-825 |
+| Damage | 19-25  |
+| Damage Type | Physical (80), Poison (20)  |
+| Physical Resist | 50-65  |
+| Fire Resist | 60-65  |
+| Cold Resist | 30-45  |
+| Poison Resist | 50-65 |
+| Energy Resist | 30-45  |
+| Virtual Armor | 35 |
+| Skills | Magic Resist (95), Tactics (80), Parrying (100), Healing (100), Wrestling (120)  |
+| Control Slots | 1  |
+| Min. Tame Skill | 91.2  |
+| Ridable | No  |
+| Special Ability | None |
+
 ## Desolator
 
 | Skill/Stat  | Value |
@@ -44,6 +67,7 @@ We offer a small variety of Donation pets in the Curiosity Shoppe.  Here are the
 | Control Slots | 1  |
 | Min. Tame Skill | 92.1  |
 | Ridable | No  |
+| Special Ability | None |
 
 ## Slasher of Veils
 
