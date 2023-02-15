@@ -2,7 +2,20 @@
 
 To see upcoming changes, be sure to check out our #announcements channel on [our discord server](https://discord.gg/U8Xm7Ev23J)!
 
-## 02/24/2023
+## 02/15/2023
+
+- More work done on upcoming Epic drops!
+- Infinite Weight Perk Deed logic fixed/re-written, must be under 90 stones backpack weight to use.
+- Lumberjacking can now yield rough stones, with the same odds as mining.
+- Infinite Shovels will be added to the Curiosity Shoppe.
+- Champ Bash is returning.
+- Pets will no longer lose skills/stats upon resurrection.
+- Found a memory issue within the PvM Ranking system and have completely fixed it.
+- Addressed one last memory leak within the auto looter system.
+- Found and addressed over 30+ other smaller memory leaks.
+- Mobs will no longer flee battle.
+
+## 02/14/2023
 
 - Lots of junk loot removed.
 - Regular items that do drop, can now drop with up to 8 properties instead of 5.
