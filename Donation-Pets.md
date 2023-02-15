@@ -67,3 +67,26 @@ We offer a small variety of Donation pets in the Curiosity Shoppe.  Here are the
 | Min. Tame Skill | 92.1  |
 | Ridable | Yes |
 | Special Ability | Dragon Breath, Heal |
+
+## Stygian Dragon
+
+| Skill/Stat  | Value |
+| ------------- | ------------- |
+| AI Type | Melee  |
+| Str  | 896-925 |
+| Dex  | 86-105 |
+| Int | 186-225 |
+| Hits | 12170 |
+| Damage | 34-36  |
+| Damage Type | Physical (40), Fire (40), Energy (20)  |
+| Physical Resist | 70  |
+| Fire Resist | 70 |
+| Cold Resist | 70  |
+| Poison Resist | 70  |
+| Energy Resist | 70  |
+| Virtual Armor | 60 |
+| Skills | Evaluating Intelligence (50.4-70), Magery (50.4-70), Magic Resist (95.3-100), Tactics (97.6-100), Wrestling (110.5-120), Necromancy (80.5-100), Spirit Speak (80.5-100) |
+| Control Slots | 2  |
+| Min. Tame Skill | 92.1  |
+| Ridable | Yes |
+| Special Ability | Dragon Breath |
