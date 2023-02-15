@@ -29,6 +29,7 @@
 * [Blood Soaked Forge of the Demigod](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Blood-Soaked-Forge-of-the-Demigod)
 * [Champ Bash](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Champ-Bash)
 * [Daily Tasks](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Daily-Tasks)
+* [Donation Pets](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Donation-Pets)
 * [Dungeon Overlords and Demigods](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Dungeon-Overlords---Demigods)
 * [Dungeon Thieving](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Dungeon-Thieving)
 * [Enhancement Crystals](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Enhancement-Crystals)
