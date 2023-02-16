@@ -2,6 +2,30 @@
 
 To see upcoming changes, be sure to check out our #announcements channel on [our discord server](https://discord.gg/U8Xm7Ev23J)!
 
+## 02/16/2023
+
+- Gold explosion effects will only happen at actual champion spawns.  Gold will still fall, just not the laggy effects.
+- Rough Stone Raffle will always start at 10 rough stones on reset.
+- New Random Reward Chest: Random Epic(s).
+- Epic Weapons will have a 30% chance to drop with between 30-80 Splintering Weapon.
+- Epic Weapons will have several chances of 15% each to apply each of the hit spells.
+- Epic Weapons that are mage focused can drop with between 30-80 hit mana leech.
+- Epic Weapons that are dexxer focused can drop with between 30-80 hit stam leech.
+- Epic Weapons of any variety will now have a 15% chance of dropping with life leech.
+- Epic Shields will have a 30% chance to drop with between 30-80 Reactive Paralyze.
+- Disabled the global announcement system, the messages are playing a useless role now that the player base has grown significantly.
+- New Item: Negative Attribute Removal Deed.
+- SUPER optimized the way our custom events register kills.
+- SUPER optimized the way champion bash registers it's scoring.
+- SUPER optimized the way taming tournaments register tamed creatures and keep score.
+- SUPER optimized the daily system.
+- Champion Daily Task kills will only count at actual champion spawns, champ bash kill will no longer count.
+- Champ Bash champions cannot drop Epic items.  Must be at an actual champ spawn to get them to drop.
+- Champions will no longer do the animations for gold explosion while inside an instance.  Gold will still drop.
+- Found and plugged a memory leak in ServUO's champion spawn code.
+- Found and plugged a memory leak in ServUO's Horde Minion code.
+- Optimized the way ships send messages to the crew on board.
+
 ## 02/15/2023
 
 - Fixed the memory leak in Gold Raffle.
@@ -16,7 +40,6 @@ To see upcoming changes, be sure to check out our #announcements channel on [our
 - Player vendors will now allow you to set price as high as 999,999,999.
 - New raffle:  Rough Stone Raffle.
 - PvM Leaderboard will now have commas in the numbers.
-
 - More work done on upcoming Epic drops!
 - Infinite Weight Perk Deed logic fixed/re-written, must be under 90 stones backpack weight to use.
 - Lumberjacking can now yield rough stones, with the same odds as mining.
