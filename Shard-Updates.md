@@ -4,6 +4,19 @@ To see upcoming changes, be sure to check out our #announcements channel on [our
 
 ## 02/15/2023
 
+- Fixed the memory leak in Gold Raffle.
+- Raffle Stones other than Luna have been removed, I've made them work independent of each other through non-static methods.
+- Universal Dye Tub will retain Security Level between restarts.
+- Epic system completed (first iteration, anyways).
+- Champions will have about a 1/500 dice roll chance of rewarding an Epic item into your player's backpack!
+- Dark Father will have about a 1/100 dice roll chance of rewarding an Epic item into your player's backpack!
+- Peerless will have about a 1/50 dice roll chance of rewarding an Epic item into your player's backpack!
+- Better loot perk will add a small portion to chance at epic drops.
+- New Perk:  Double Epic Chance
+- Player vendors will now allow you to set price as high as 999,999,999.
+- New raffle:  Rough Stone Raffle.
+- PvM Leaderboard will now have commas in the numbers.
+
 - More work done on upcoming Epic drops!
 - Infinite Weight Perk Deed logic fixed/re-written, must be under 90 stones backpack weight to use.
 - Lumberjacking can now yield rough stones, with the same odds as mining.
