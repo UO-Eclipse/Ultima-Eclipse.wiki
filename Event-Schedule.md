@@ -1,4 +1,4 @@
-On Ultima Eclipse, we have several event types!  Be sure to check out our #town-crier channel on Discord to see the leading scoring players and more information.
+On Ultima Eclipse, we have several event types!  Be sure to check out our #town-crier channel on [Discord](https://discord.gg/H7PEjvu) to see the leading scoring players and more information.
 
 Event Schedule represents **Eastern Standard Time**
 
