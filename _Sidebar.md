@@ -14,6 +14,8 @@
 * [Pet Workshop](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Pet-Workshop)
 * [Curiousity Shoppe Bonus Gifts](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Curiosity-Shoppe-Bonus-Gifts)
 
+[Event Schedule](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Event-Schedule)
+
 **Customized Core Systems**
 
 * [Champion Spawns (Instanced/Not)](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Champion-Spawns)
