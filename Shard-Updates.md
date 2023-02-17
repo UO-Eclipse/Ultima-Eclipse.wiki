@@ -2,6 +2,17 @@
 
 To see upcoming changes, be sure to check out our #announcements channel on [our discord server](https://discord.gg/U8Xm7Ev23J)!
 
+## 02/17/2023
+
+- Events will now run on scheduled time and days, all scheduled to Eastern Standard Time.
+- New Raffle:  Random Epic Item Chest - 1 mil / entry.
+- Population Control will announce event ending.
+- Using Make Number in craft menus will craft with zero delay time between items (instant craft) :)
+- Super optimized the autolooter's looting portion - way smoother.
+- Dungeon bosses can now drop Epics (same odds as peerless), Demigods have double that chance to drop one.
+- Stackable auto-looted items should now always stack in backpack.
+- Fixed an item leak in the autolooter that was creating around 500k items that were unreachable.
+
 ## 02/16/2023
 
 - Gold explosion effects will only happen at actual champion spawns.  Gold will still fall, just not the laggy effects.
