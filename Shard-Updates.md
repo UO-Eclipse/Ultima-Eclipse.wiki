@@ -2,6 +2,21 @@
 
 To see upcoming changes, be sure to check out our #announcements channel on [our discord server](https://discord.gg/U8Xm7Ev23J)!
 
+## 02/22/2023
+
+- Fixed an instance where our Json API stream writer wasn't disposing itself.
+
+## 02/21/2023
+
+- Fixed the taming tournament announcement, it will properly say the creature type now (oops).
+- Desolate Champions will now give one Powerscroll per person that did enough damage.  It will still give them randomly.
+- Now that lag issue is addressed, Champ Bash will once again spawn 100 champions, rather than 60.
+- Quest Master quest gold reward increased 10x.
+- Peerless timer for after boss slain lowered from 15 minutes to 3 minutes.
+- Peerless timer to slay the boss lowered from 90 minutes down to 30 minutes.
+- New storage key:  Bioengineering Lab (we will give one to those that bought the storage key collections, free of charge).
+- Rewrote the way Champ Bash keeps scoring, much much more optimized, and zero loops to check on kills now!
+
 ## 02/17/2023
 
 - Events will now run on scheduled time and days, all scheduled to Eastern Standard Time.
