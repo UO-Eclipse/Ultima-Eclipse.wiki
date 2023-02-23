@@ -6,6 +6,17 @@ To see upcoming changes, be sure to check out our #announcements channel on [our
 
 - Fixed an instance where our Json API stream writer wasn't disposing itself.
 
+## 02/22/2023
+
+- Bioengineering Lab updated to display just creature names under DNA entries, rather than the full namespace of the object type.
+- Completely rewrote the scoring mechanism for Eclipse Fishing Tournament to be much more optimized.
+- Fishing catches during the tournament will correctly message, regardless if the same player is still in the lead or not.
+- Hue Center will now allow you to test hues for 5 seconds on any pet or item in your backpack.
+- Greatly Optimized Population Control Register Kill methods.
+- Completely rewrote the scoring mechanism for Eclipse Taming Tournament to be much more optimized.
+- Tames during the tournament will correctly message, regardless if the same player is still in the lead or not.
+- New Command:  [HueCenter - allows you to use the Hue Center from any location.
+
 ## 02/21/2023
 
 - Fixed the taming tournament announcement, it will properly say the creature type now (oops).
