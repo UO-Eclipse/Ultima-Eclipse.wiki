@@ -2,7 +2,7 @@
 
 To see upcoming changes, be sure to check out our #announcements channel on [our discord server](https://discord.gg/U8Xm7Ev23J)!
 
-# 02/22/2023
+## 02/22/2023
 
 - Bioengineering Lab updated to display just creature names under DNA entries, rather than the full namespace of the object type.
 - Completely rewrote the scoring mechanism for Eclipse Fishing Tournament to be much more optimized.
