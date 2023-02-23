@@ -2,11 +2,7 @@
 
 To see upcoming changes, be sure to check out our #announcements channel on [our discord server](https://discord.gg/U8Xm7Ev23J)!
 
-## 02/22/2023
-
-- Fixed an instance where our Json API stream writer wasn't disposing itself.
-
-## 02/22/2023
+# 02/22/2023
 
 - Bioengineering Lab updated to display just creature names under DNA entries, rather than the full namespace of the object type.
 - Completely rewrote the scoring mechanism for Eclipse Fishing Tournament to be much more optimized.
@@ -16,6 +12,7 @@ To see upcoming changes, be sure to check out our #announcements channel on [our
 - Completely rewrote the scoring mechanism for Eclipse Taming Tournament to be much more optimized.
 - Tames during the tournament will correctly message, regardless if the same player is still in the lead or not.
 - New Command:  [HueCenter - allows you to use the Hue Center from any location.
+- Fixed an instance where our Json API stream writer wasn't disposing itself.
 
 ## 02/21/2023
 
