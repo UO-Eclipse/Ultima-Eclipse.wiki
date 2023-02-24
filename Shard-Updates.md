@@ -2,6 +2,18 @@
 
 To see upcoming changes, be sure to check out our #announcements channel on [our discord server](https://discord.gg/U8Xm7Ev23J)!
 
+## 02/24/2023
+
+- Fixed strange crash issue in account runebook.
+- Characters less than 7 days old will now earn an additional Gameplay Point on each tick.
+- Cleaned up spawners throughout Luna.  They wander less now.
+- Auto Looter will now check if items are a sub-type of your items listed in "Loot By Type" and will pick up those matches.
+- Cleaned up the rest of the Bioengineering Lab class name respresentations.
+- New Storage Key:  Perk Codex - Stores perk deeds.
+- Further optimized Population Control kill handler.
+- Optimized Base Event System in a way to reuse events, clear their data and set up fresh games, rather than create new event objects for each case.
+- Further optimized the OnBeforeKill method for our Base Event System - should help with potential lag issues as well.
+
 ## 02/22/2023
 
 - Bioengineering Lab updated to display just creature names under DNA entries, rather than the full namespace of the object type.
