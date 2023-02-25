@@ -2,6 +2,14 @@
 
 To see upcoming changes, be sure to check out our #announcements channel on [our discord server](https://discord.gg/U8Xm7Ev23J)!
 
+## 02/25/2023
+
+- Added more height to full master key gump.
+- Set champion spawn rates back to normal now that the memory issue is addressed.
+- Added back loot packs now that the memory issue is addressed.
+- You can now equip items on your pets via paperdoll.  Be careful with this for now.
+- Bioengineered Eggs will now properly derive their augments/power/etc from the Petri Dish.
+
 ## 02/24/2023
 
 - Fixed strange crash issue in account runebook.
