@@ -9,6 +9,13 @@ To see upcoming changes, be sure to check out our #announcements channel on [our
 - Eclipse Auction Bot can now place random Epic Items on auction.
 - New Item:  Max Stat Cap Increase Brew - These will allow you to add to your individual stat caps (Str, Dex, Int), which allows your gear to bring these stats higher than their gear-capped 150 limits.  The cap of individual stat caps will now reside at 300.
 - Ripping out a lot of the junk loots again, they add more lag than they're worth.
+- Private Champ spawns can now deactivate after 1 hour of inactivity.
+- Private Champ spawns can be reactivated by double clicking the champion idol - at no cost to the instance owner.
+- Regular champion spawns will now expire after 1 hour of inactivity, rather than 4.
+- Cleaned up quite a few Desolate champion spawns, and fixed their spawning.
+- Champion spawns will now deactivate completely on expiry, rather than just moving back levels or back down to level 0.
+- Champion Spawns spawn levels turned back down to help further alleviate laggy situations.
+- Champion Spawn auto activator rotations completely disabled.
 
 ## 02/25/2023
 
