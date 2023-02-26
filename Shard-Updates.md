@@ -2,6 +2,14 @@
 
 To see upcoming changes, be sure to check out our #announcements channel on [our discord server](https://discord.gg/U8Xm7Ev23J)!
 
+## 02/26/2023
+
+- Uncontrolled mobiles will no longer throw an animation packet when changing combatants.
+- Master Key will auto key items when your pack is 100 stones away from overweight, instead of 4 stones. (More often)
+- Eclipse Auction Bot can now place random Epic Items on auction.
+- New Item:  Max Stat Cap Increase Brew - These will allow you to add to your individual stat caps (Str, Dex, Int), which allows your gear to bring these stats higher than their gear-capped 150 limits.  The cap of individual stat caps will now reside at 300.
+- Ripping out a lot of the junk loots again, they add more lag than they're worth.
+
 ## 02/25/2023
 
 - Added more height to full master key gump.
