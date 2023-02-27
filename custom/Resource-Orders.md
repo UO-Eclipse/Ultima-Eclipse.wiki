@@ -35,6 +35,8 @@ He will drop a resource order deed in your backpack.
 | **50,001 - 90,000 gp**| Up to 45,000 gp<br>Up to 9 Rough Stones<br>50% random crafting scroll (105 - 120)<br>75% random piece of Apprentice gear |
 | **90,001 gp +** | Up to ~60,000 gp (Max depends on resource and amount)<br>Up to ~15 Rough Stones<br>15% Portable Forge<br>75% random crafting scroll (110 - 120)<br>30% random piece of Journeyman's gear<br> |
 
+**Gold rewarded is half of the value listed on the resource order.**
+
 ### Possible Powerscroll Types
 
 The powerscroll drops are different than what you will find at any regular ol' champion.  They are as listed:
