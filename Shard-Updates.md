@@ -2,6 +2,15 @@
 
 To see upcoming changes, be sure to check out our #announcements channel on [our discord server](https://discord.gg/U8Xm7Ev23J)!
 
+## 02/27/2023
+
+- Glimmering Chests will now contain magical residue, enchanted essence, and relic fragment.  Level 1: 1 each, Level 2: 1-5 of each, Level 3: 1-10 of each, Level 4: 1-15 of each, Level 5: 1-20 of each.
+- Rare Serpent Egg added to the Peerless Storage
+- Champion Spawns will only deactivate if they expire down to their starting level of activation, after 3 hours of not being actively participated in.
+- Max Stat Cap Increase Brews will now also add +5 to your character's overall stat cap.
+- Mobs killed at champion spawns will no longer count towards Population Control kills.  This one will go in after next reset.
+- Fixed a small memory leak in our auto looting system.
+
 ## 02/26/2023
 
 - Uncontrolled mobiles will no longer throw an animation packet when changing combatants.
