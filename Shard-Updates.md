@@ -9,6 +9,12 @@ To see upcoming changes, be sure to check out our #announcements channel on [our
 - Fixes applied for withdrawing DNA Sample from Bioengineering Lab.  It should now correctly construct.
 - DNA Sample drops fixed - skin flaking will drop more often than bodily fluids.
 - Quivers will now allow you to carry tub-dipped arrows and bolts.
+- Fixed an issue where our JSON api writer wasn't disposing file writer properly, which added up to more and more memory being eaten up over time (this explains our lag after so many hours)
+- Mannequins will now correctly work inside of instances.
+- You can now equip/unequip equipment on any pet!  When you double click a pet that you own, their backpack will also open, giving you access to their belongings.
+- Mannequins in regular houses can now be used by any house co-owner.
+- Mannequins inside of instanced real estate can now be used by any instance co-owner.
+- Valor should properly pop champ spawns again that were previously expired.
 
 ## 02/27/2023
 
