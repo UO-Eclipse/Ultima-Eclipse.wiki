@@ -2,6 +2,14 @@
 
 To see upcoming changes, be sure to check out our #announcements channel on [our discord server](https://discord.gg/U8Xm7Ev23J)!
 
+## 03/02/2023
+
+- Disabling player login world broadcast messages.  Since they deal with packets and add to the latency on login.
+- Reworked the scoring messages in our event system.  They no longer use client packets, but rather loop the online players and performs a SendMessage instead.
+- Fixes applied for withdrawing DNA Sample from Bioengineering Lab.  It should now correctly construct.
+- DNA Sample drops fixed - skin flaking will drop more often than bodily fluids.
+- Quivers will now allow you to carry tub-dipped arrows and bolts.
+
 ## 02/27/2023
 
 - Glimmering Chests will now contain magical residue, enchanted essence, and relic fragment.  Level 1: 1 each, Level 2: 1-5 of each, Level 3: 1-10 of each, Level 4: 1-15 of each, Level 5: 1-20 of each.
