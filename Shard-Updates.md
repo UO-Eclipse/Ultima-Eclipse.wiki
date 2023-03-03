@@ -2,6 +2,14 @@
 
 To see upcoming changes, be sure to check out our #announcements channel on [our discord server](https://discord.gg/U8Xm7Ev23J)!
 
+## 03/03/2023
+
+- You can no longer sell items to vendors.  This will change when I work out a better solution, but will need more than a few hours to put it together.
+- All player crafted heater shields have been deleted.  This does not include relics, epics, artifacts, named items, etc.
+- Deleted more than half of our world items clearing out the exploited shields.
+- World Saves will now happen every hour, instead of every 30 mins.
+
+
 ## 03/02/2023
 
 - Disabling player login world broadcast messages.  Since they deal with packets and add to the latency on login.
