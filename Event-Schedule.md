@@ -22,6 +22,10 @@ Monday - Sunday:  8am, 2pm, 8pm
 
 Monday - Sunday:  12am, 4am, 8am, 12pm, 4pm, 8pm
 
+## Heavy Harvest
+
+Monday - Sunday: 10am, 4pm, 10pm
+
 ## Population Control
 
 Monday - Sunday:  12am, 2am, 4am, 6am, 8am, 10am, 12pm, 2pm, 4pm, 6pm, 8pm, 10pm
