@@ -2,6 +2,13 @@
 
 To see upcoming changes, be sure to check out our #announcements channel on [our discord server](https://discord.gg/U8Xm7Ev23J)!
 
+## 03/04/2023
+
+- New Event: Heavy Harvest - gather as much of the selected resource as possible before time runs out.  Runs Monday - Sunday: 10am, 4pm, 10pm.
+- Vendors will once again purchase good from players.  They now delete the item on purchase, regardless if it's able to be restocked.
+- Cleaned up gold sweeping and some object disposal issues.
+- Kills at champ spawns will no longer count towards population control bonus pvm points.
+
 ## 03/03/2023
 
 - You can no longer sell items to vendors.  This will change when I work out a better solution, but will need more than a few hours to put it together.
