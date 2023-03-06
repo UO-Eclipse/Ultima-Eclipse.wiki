@@ -2,6 +2,17 @@
 
 To see upcoming changes, be sure to check out our #announcements channel on [our discord server](https://discord.gg/U8Xm7Ev23J)!
 
+## 03/06/2023
+
+- Treasure Hunter's Storage will now display a level column that will be sortable, for treasure maps and SOS.
+- Valor will now activate champ spawns that have previously expired correctly.
+- Eclipse Auction House will now run 200 auctions daily, and this will now include random epic items.
+- House Teleporters should now work inside of instanced real estate.
+- Heavy Harvest scoring completely reworked.
+- Adding back the time delay in crafting for now, at least until I can debug further.
+- Fixed a memory leak that was still happening from instanced champ spawns.  Plugged it 100%.  This appears to be the last of the leak issue.
+- Turning back on login announcements.
+
 ## 03/04/2023
 
 - New Event: Heavy Harvest - gather as much of the selected resource as possible before time runs out.  Runs Monday - Sunday: 10am, 4pm, 10pm.
