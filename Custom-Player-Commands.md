@@ -58,7 +58,7 @@ Add the type after the above command to auto swap your mounts body while riding 
 ### [fixme
 
 Provides several options for fixing things for your character, if you happen to be on at a time when staff is away.
-```
+
 ### [forsale
 
 Set a price on an item - lock it down or wear it while afk, and players can purchase the item using the [purchase command.
