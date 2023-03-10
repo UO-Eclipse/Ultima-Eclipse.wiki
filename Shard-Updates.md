@@ -2,6 +2,15 @@
 
 To see upcoming changes, be sure to check out our #announcements channel on [our discord server](https://discord.gg/U8Xm7Ev23J)!
 
+## 03/10/2023
+
+- Fixed scaling of stats/skills for bio pets on level up.  You may need to get with me if you've used pet workshop, etc after the fact.
+- Bio Pets will automatically adjust to their corrected leveled skills/stats at next server up.
+- Using a Home Landscaping Permit will now auto refresh the house sign's property list.
+- Moved some methods for Heavy Harvest.
+- Fixed scoring messages on Heavy Harvest.
+- New Command: [BandSelf - this will first try to use an everlasting bandage in your pack, then will fall back to normal bandages.
+
 ## 03/06/2023
 
 - Treasure Hunter's Storage will now display a level column that will be sortable, for treasure maps and SOS.
