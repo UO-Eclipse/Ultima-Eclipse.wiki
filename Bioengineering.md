@@ -457,76 +457,6 @@ Players can discover new ability combinations by:
 
 To breed your pet and get the next generation egg, use the command `[biobreed`, and then target your pet, then target a second pet of the same creature type, same generation and same level.  The owner of both pets will receive an egg, and if one player owns both pets - they get both eggs.
 
-#### Implementation Details
-
-##### Technical Architecture
-The bioengineering system consists of several key components:
-
-- **BioengineeringAbilities.cs**: Core ability definitions and effects (228 total abilities)
-- **BioengineeringSystem.cs**: Main system logic and pet management
-- **BioAbilityController.cs**: Handles ability activation and triggers
-- **BioengineeredEgg.cs**: Manages egg creation and hatching
-- **BioengineeringAbilityGump.cs**: User interface for ability selection
-
-##### Ability Implementation
-Each ability is implemented with:
-```csharp
-// Example ability structure
-Abilities["Ability Name"] = new BioengineeringAbility(
-    "Ability Name",           // Display name
-    cost,                     // Ability points required
-    manaCost,                 // Mana cost per use
-    AbilityType.Category,     // Category classification
-    "Description text",       // Player-visible description
-    DoAbilityEffect          // Implementation method
-);
-```
-
-##### Effect Methods
-All abilities use standardized effect methods that handle:
-- Damage calculations with resistances
-- Visual effects and animations
-- Mana consumption and cooldowns
-- Area of effect calculations
-- Status effect applications
-- Targeting and range validation
-
-#### Troubleshooting
-
-##### Common Issues
-
-**Pet Not Using Abilities:**
-- Verify pet has sufficient mana (check pet's mana pool)
-- Ensure abilities are not on cooldown (30-second default)
-- Check if pet is in combat (most abilities require active combat)
-- Confirm ability was properly learned during generation advancement
-
-**Ability Selection Not Working:**
-- Pet must be level 100 and ready for next generation
-- Use `[biobreed` command to access ability selection
-- Ensure you have the required ability points available
-- Check that target abilities aren't already known
-
-**Visual Effects Not Appearing:**
-- Client may need updates for newer effect IDs
-- Some effects require Enhanced Client features
-- Network lag can delay visual feedback
-- Verify Custom Client Patches are installed
-
-**Performance Issues:**
-- Area abilities can cause lag with many targets
-- Reduce ability trigger frequency in crowded areas
-- Some cosmic abilities are intentionally resource-intensive
-- Consider limiting concurrent ability activations
-
-##### Debug Commands
-
-**For Staff/GameMasters:**
-- `[bioinfo`: Displays detailed pet ability information
-- `[biogive [abilityname]`: Directly grants specific ability
-- `[bioreset`: Resets all pet abilities (for testing)
-- `[biotest`: Triggers ability effects for testing
-- `[biomana [amount]`: Sets pet mana for testing
 
 #### Examples and Use Cases
 
@@ -595,11 +525,6 @@ All abilities use standardized effect methods that handle:
 - Hardened Carapace + Rapid Regeneration (survivability)
 - Lightning Strike or Plasma Burst (reliable damage)
 
-**PvP Arena Fighter:**
-- Camouflage + Shadow Bolt (stealth burst)
-- Displacement + Phase Shift (anti-targeting)
-- Psychic Scream (player confusion/disruption)
-
 **Treasure Hunter Assistant:**
 - Dimensional Pocket (extra storage)
 - Wall Climbing + Burrowing (access hidden areas)
@@ -610,19 +535,7 @@ All abilities use standardized effect methods that handle:
 - Temporal Shield (survive boss special attacks)
 - Reality Anchor (prevent boss escapes/teleports)
 
-#### Future Developments
 
-##### Planned Expansions
-- **Hybrid Categories**: Abilities that span multiple types
-- **Legendary Abilities**: Ultra-rare powers from unique creatures
-- **Environmental Abilities**: Powers tied to specific locations
-- **Seasonal Abilities**: Limited-time powers from special events
-
-##### Community Features
-- **Ability Trading**: Exchange learned abilities between pets
-- **Tournament Brackets**: Organized competitions for bioengineered pets
-- **Research Guilds**: Player organizations dedicated to discovering new combinations
-- **Genetic Databases**: Shared repositories of successful builds
 
 #### Conclusion
 
