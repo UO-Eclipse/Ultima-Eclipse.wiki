@@ -1,4 +1,4 @@
-Rune Crafting allows you to create extremely powerful gear on Ultima Eclipse.  While you may see some players walking around with crazy gear, bare in mind - it came at quite a gamble.
+Rune Crafting allows you to create extremely powerful gear on Ultima Eclipse.  While you may see some players walking around with crazy gear, bear in mind - it came at quite a gamble.
 
 ## Rough Stones
 
@@ -15,13 +15,78 @@ Rune Chisels can be purchased from any NPC scribe.  They have uses, just like an
 
 ## Rune Crafting
 
-Once you have crafted a rough stone into a blank rune, choose the enhancement you wish to craft.  Each rune has a syllable associated to it's affect on gear.  You can find the list at the bottom of this page.
+Once you have crafted a rough stone into a blank rune, choose the enhancement you wish to craft.  Each rune has a syllable associated to its affect on gear.  You can find the list at the bottom of this page.
+
+## Rune Quality System
+
+All crafted runes can have different quality levels which affect their effectiveness when applied:
+
+* **Poor** (Gray): 50% effectiveness - Lower skill crafters may produce these
+* **Normal** (Default): 100% effectiveness - Standard quality
+* **Fine** (Light Blue): 125% effectiveness - Better than standard
+* **Masterwork** (Purple): 150% effectiveness - Significantly enhanced power
+* **Legendary** (Gold): 200% effectiveness - Extremely rare, twice as powerful
+
+The rune quality is determined by your Inscription skill when crafting, with higher skill increasing the chance of better quality runes. The appearance of the rune changes based on its quality, making it easy to identify valuable runes.
+
+### Quality Effects
+The quality multiplier directly affects the power of the rune's enhancement when applied to an item. For example:
+* A Legendary sar-rune (inc. weapon damage) will provide twice the damage bonus of a Normal one
+* A Poor gra-rune (hit leech hits) will only provide half the life leech of a Normal one
 
 ## Applying Your Rune To Gear
 
 Double click the crafted rune and target the gear you wish to add the attribute to.  
 
 **Be careful!**  If the rune fails to apply to the gear, **your gear** and the rune are destroyed **forever**!
+
+## Rune Combining System
+
+The Rune Combining system allows players to fuse two basic runes into more powerful composite runes. This advanced crafting requires:
+
+* 90.0 Inscription skill minimum
+* A Rune Combiner tool (gold-hued device)
+* Two compatible basic runes
+
+### How To Combine Runes
+
+1. Double-click the Rune Combiner
+2. Select the first rune when prompted
+3. Select the second rune when prompted
+4. The system will attempt to combine them based on your Inscription skill
+
+### Combination Success and Failure
+
+* Higher Inscription skill increases your chance of success
+* Higher quality runes are more difficult to combine
+* On success: Both original runes are consumed and a new composite rune is created
+* On failure: Both original runes are destroyed with no product
+
+### Composite Rune Quality
+
+Combined runes typically have their quality determined by:
+* The average quality of the two component runes
+* A 10% chance for quality upgrade (up to Legendary)
+
+## Composite Runes
+
+Composite runes provide multiple effects in a single rune application. The following combinations are available:
+
+### Original Composite Runes
+* **Warrior** (sar + tym): Weapon Damage + Swing Speed
+* **Guardian** (uus + ra): Attack Chance + Defense Chance
+* **Mage** (um + summ): Cast Speed + Cast Recovery
+* **Scholar** (om + pas): Mana Regeneration + Lower Mana Cost
+* **Vitality** (mu + beh): Hit Regeneration + Stamina Regeneration
+* **Durability** (aglo + rel): Durability Bonus + Self Repair
+* **Elemental Balance** (flam + del): Fire Resist + Cold Resist
+* **Elemental Strike** (kal + xen): Hit Fireball + Hit Lightning
+
+### New Composite Runes
+* **Battlemage** (corp + quas): Spell Damage + Mana Leech
+* **Assassin** (malas + an): Hit Poison Area + Hit Dispel
+* **Wizardry** (ylem + ahm): Lower Reagent Cost + Spell Channeling
+* **Berserk** (vas + bal): Strength Bonus + Stamina Leech
 
 ## Break Chance Formula
 
@@ -51,6 +116,8 @@ if(perks.BetterRuneCrafting > System.DateTime.UtcNow)
 ```
 
 If DestroyChance is less than 0.4, OR a second dice roll of a random number between 0-1 is less than 0.02 (2% floating chance to break, no matter what), destroy the item.  If your DestroyChance variable is greater than 0.4 (with it's added bonuses listed), the rune applies to the gear.
+
+**Note:** The quality of the rune doesn't affect break chance, but higher quality runes provide stronger enhancements when successfully applied.
 
 ## Syllable - Effect List
 
