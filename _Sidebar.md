@@ -35,6 +35,7 @@
 * [Dungeon Overlords and Demigods](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Dungeon-Overlords---Demigods)
 * [Dungeon Thieving](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Dungeon-Thieving)
 * [Enhancement Crystals](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Enhancement-Crystals)
+* [Epic Mining](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Epic-Mining)
 * [For Sale System](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/For-Sale-System)
 * [Glimmering Chest of Belongings](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Glimmering-Chests)
 * [Gold Raffle](https://github.com/UO-Eclipse/Ultima-Eclipse/wiki/Gold-Raffle)
