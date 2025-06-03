@@ -70,23 +70,8 @@ Combined runes typically have their quality determined by:
 
 ## Composite Runes
 
-Composite runes provide multiple effects in a single rune application. The following combinations are available:
+Composite runes provide multiple effects in a single rune application.
 
-### Original Composite Runes
-* **Warrior** (sar + tym): Weapon Damage + Swing Speed
-* **Guardian** (uus + ra): Attack Chance + Defense Chance
-* **Mage** (um + summ): Cast Speed + Cast Recovery
-* **Scholar** (om + pas): Mana Regeneration + Lower Mana Cost
-* **Vitality** (mu + beh): Hit Regeneration + Stamina Regeneration
-* **Durability** (aglo + rel): Durability Bonus + Self Repair
-* **Elemental Balance** (flam + del): Fire Resist + Cold Resist
-* **Elemental Strike** (kal + xen): Hit Fireball + Hit Lightning
-
-### New Composite Runes
-* **Battlemage** (corp + quas): Spell Damage + Mana Leech
-* **Assassin** (malas + an): Hit Poison Area + Hit Dispel
-* **Wizardry** (ylem + ahm): Lower Reagent Cost + Spell Channeling
-* **Berserk** (vas + bal): Strength Bonus + Stamina Leech
 
 ## Break Chance Formula
 
@@ -169,3 +154,40 @@ If DestroyChance is less than 0.4, OR a second dice roll of a random number betw
 * xen -	hit lightning
 * ylem - lower reg cost
 * zu -	enhance potions
+
+### Composite Rune List (All Available)
+
+* **Warrior** (sar + tym): Weapon Damage + Swing Speed
+* **Guardian** (uus + ra): Hit Chance + Defense Chance Increase
+* **Mage** (um + summ): Faster Casting + Faster Cast Recovery
+* **Scholar** (om + pas): Mana Regeneration + Lower Mana Cost
+* **Vitality** (mu + beh): Hit Point Regeneration + Stamina Regeneration
+* **Durability** (aglo + rel): Durability Bonus + Self Repair
+* **Elemental Balance** (flam + del): Fire Resist + Cold Resist
+* **Elemental Strike** (kal + xen): Hit Fireball + Hit Lightning
+* **Battlemage** (corp + quas): Spell Damage + Mana Leech
+* **Assassin** (malas + an): Hit Poison Area + Hit Dispel
+* **Wizardry** (ylem + ahm): Lower Reagent Cost + Spell Channeling
+* **Berserk** (vas + bal): Strength Bonus + Stamina Leech
+* **Frostfire**: Hit Fire Area + Hit Cold Area
+* **Vampiric**: Hit Life Leech + Hit Mana Leech
+* **Tempest**: Hit Energy Area + Hit Lightning
+* **Juggernaut**: Bonus Hits + Durability Bonus
+* **Trickster**: Luck + Lower Mana Cost
+* **Sentinel**: Reflect Physical + Defense Chance
+* **Reaver**: Hit Harm + Hit Magic Arrow
+* **Titan**: Bonus Strength + Bonus Dexterity
+* **Oracle**: Night Sight + Mana Regeneration
+* **Alchemist**: Enhance Potions + Lower Reagent Cost
+* **Phoenix**: Hit Fire Area + Self Repair
+* **Glacier**: Cold Resist + Stamina Regeneration
+* **Venom**: Hit Poison Area + Poison Resist
+* **Thunderlord**: Hit Lightning + Energy Resist
+* **Rejuvenation**: Hit Regeneration + Mana Regeneration
+* **Shadow**: Night Sight + Stealth
+* **Berserker**: Bonus Strength + Hit Leech Hits
+* **Mystic**: Spell Damage + Cast Speed
+* **Sentinel Prime**: Reflect Physical + Bonus Hits
+* **Trickster Prime**: Luck + Hit Magic Arrow
+
+See in-game for exact effects and requirements for each composite rune.
